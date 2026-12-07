@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-04T15:39:48.245877+00:00",
+  "updated": "2026-12-07T02:45:43.558377+00:00",
   "fx": {
-    "USDJPY": 160.58
+    "USDJPY": 160.907
   },
   "prices": {
     "JP:7203": {
-      "price": 3474.0,
-      "prevClose": 3409.0,
-      "changePct": 1.91,
+      "price": 3501.0,
+      "prevClose": 3474.0,
+      "changePct": 0.78,
       "currency": "JPY",
-      "ma_short": 3336.92,
-      "ma_long": 3131.63,
+      "ma_short": 3370.8,
+      "ma_long": 3144.57,
       "high52": 3944.0,
       "low52": 2686.0,
-      "asOf": "2026-12-04T06:30:00+00:00",
+      "asOf": "2026-12-07T02:30:00+00:00",
       "name": "トヨタ自動車",
       "yuutaiWarning": false,
       "analysis": {
-        "score": 71,
+        "score": 77,
         "rating": "candidate",
         "reasons": [
           {
@@ -26,18 +26,18 @@
             "max": 25
           },
           {
-            "text": "75日線の傾き（20日で+3.9%）",
+            "text": "75日線の傾き（20日で+3.8%）",
             "pts": 15.0,
             "max": 15
           },
           {
-            "text": "52週高値の88%の位置",
-            "pts": 12.1,
+            "text": "52週高値の89%の位置",
+            "pts": 12.5,
             "max": 20
           },
           {
-            "text": "半年の値上がり率 +14.2%",
-            "pts": 9.5,
+            "text": "半年の値上がり率 +23.1%",
+            "pts": 15.4,
             "max": 20
           },
           {
@@ -51,21 +51,27 @@
       "news": {
         "checked": true,
         "count": 8,
-        "warnings": [],
+        "warnings": [
+          {
+            "keyword": "リコール",
+            "title": "トヨタ『ダイナ』など1512台リコール、エアバッグ不具合（レスポンス） - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTU0pub1Z0bVJJWWpCOEptYldoQkRtQ0dGQ2NqTklpS05Rdndpa3ZfMUJ1Y2VsR2J4YlRYZm92dnRia09XT04zVlh2SE5PMG1lTVpvY1FvdUZFUDBNRkV3S0ZRLXZqUjMzT2JvZ2dxZlJXOVJSR0JKenAyemlfN1E?oc=5"
+          }
+        ],
         "positives": [],
-        "riskFlag": false
+        "riskFlag": true
       }
     },
     "JP:9432": {
-      "price": 173.5,
-      "prevClose": 167.8000030517578,
-      "changePct": 3.4,
+      "price": 173.2,
+      "prevClose": 173.5,
+      "changePct": -0.17,
       "currency": "JPY",
-      "ma_short": 168.02,
-      "ma_long": 170.53,
+      "ma_short": 168.15,
+      "ma_long": 170.84,
       "high52": 180.0,
       "low52": 142.8,
-      "asOf": "2026-12-04T06:30:00+00:00",
+      "asOf": "2026-12-07T02:30:00+00:00",
       "name": "NTT",
       "yuutaiWarning": false,
       "analysis": {
@@ -78,23 +84,23 @@
             "max": 25
           },
           {
-            "text": "75日線の傾き（20日で+2.2%）",
-            "pts": 10.8,
+            "text": "75日線の傾き（20日で+2.1%）",
+            "pts": 10.7,
             "max": 15
           },
           {
             "text": "52週高値の96%の位置",
-            "pts": 17.6,
+            "pts": 17.5,
             "max": 20
           },
           {
-            "text": "半年の値上がり率 +16.1%",
-            "pts": 10.7,
+            "text": "半年の値上がり率 +17.1%",
+            "pts": 11.4,
             "max": 20
           },
           {
             "text": "値動きの荒さ（年率換算 22%）",
-            "pts": 19.0,
+            "pts": 18.8,
             "max": 20
           }
         ],
@@ -104,24 +110,30 @@
         "checked": true,
         "count": 8,
         "warnings": [],
-        "positives": [],
+        "positives": [
+          {
+            "keyword": "上方修正",
+            "title": "NTT、2026年度の第2四半期累計決算は営業収益が過去最高を更新 通期業績予想を上方修正 - Biz/Zine",
+            "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5xcXdkMkU4Tk81OG5OcnNNMnA3UDVSY1V0TWREcEZWc2VxS0wwdl9NLXRwQXRFNjhsYm9lUWc3WmJ2aE84MGMwdlV6SmY?oc=5"
+          }
+        ],
         "riskFlag": false
       }
     },
     "JP:8058": {
-      "price": 5335.0,
-      "prevClose": 5288.0,
-      "changePct": 0.89,
+      "price": 5326.0,
+      "prevClose": 5335.0,
+      "changePct": -0.17,
       "currency": "JPY",
-      "ma_short": 5124.04,
-      "ma_long": 4912.76,
+      "ma_short": 5160.28,
+      "ma_long": 4926.89,
       "high52": 5882.0,
       "low52": 3512.0,
-      "asOf": "2026-12-04T06:30:00+00:00",
+      "asOf": "2026-12-07T02:30:00+00:00",
       "name": "三菱商事",
       "yuutaiWarning": false,
       "analysis": {
-        "score": 66,
+        "score": 69,
         "rating": "watch",
         "reasons": [
           {
@@ -131,22 +143,22 @@
           },
           {
             "text": "75日線の傾き（20日で+2.4%）",
-            "pts": 12.1,
+            "pts": 11.9,
             "max": 15
           },
           {
             "text": "52週高値の91%の位置",
-            "pts": 13.8,
+            "pts": 13.7,
             "max": 20
           },
           {
-            "text": "半年の値上がり率 +5.3%",
-            "pts": 3.6,
+            "text": "半年の値上がり率 +8.2%",
+            "pts": 5.4,
             "max": 20
           },
           {
-            "text": "値動きの荒さ（年率換算 36%）",
-            "pts": 11.9,
+            "text": "値動きの荒さ（年率換算 35%）",
+            "pts": 12.6,
             "max": 20
           }
         ],
@@ -161,19 +173,19 @@
       }
     },
     "US:AAPL": {
-      "price": 347.5,
+      "price": 345.87,
       "prevClose": 346.8500061035156,
-      "changePct": 0.19,
+      "changePct": -0.28,
       "currency": "USD",
-      "ma_short": 349.34,
-      "ma_long": 338.03,
+      "ma_short": 349.28,
+      "ma_long": 338.01,
       "high52": 358.54,
       "low52": 246.63,
-      "asOf": "2026-12-04T15:39:55+00:00",
+      "asOf": "2026-12-04T21:00:01+00:00",
       "name": "Apple",
       "yuutaiWarning": false,
       "analysis": {
-        "score": 81,
+        "score": 80,
         "rating": "candidate",
         "reasons": [
           {
@@ -187,13 +199,13 @@
             "max": 15
           },
           {
-            "text": "52週高値の97%の位置",
-            "pts": 17.9,
+            "text": "52週高値の96%の位置",
+            "pts": 17.6,
             "max": 20
           },
           {
-            "text": "半年の値上がり率 +13.1%",
-            "pts": 8.7,
+            "text": "半年の値上がり率 +12.5%",
+            "pts": 8.4,
             "max": 20
           },
           {
@@ -208,36 +220,25 @@
         "checked": true,
         "count": 8,
         "warnings": [],
-        "positives": [
-          {
-            "keyword": "受賞",
-            "title": "Apple、2026年の「App Store Awards」受賞アプリ発表！ベストiPhoneゲームは「BALL x PIT」（GAME Watch） - Yahoo!ニュース",
-            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwMG8wLU9VNjJBN1Uwa1UyMmJzT1M5dUJuakRsMlVJNnRiZU5INXpNQ1R4d2s1YzN1QVFnS1VOcjVuNHdrYXYtbmgyWWJzYTZubWh3LTdUQ2tPd05BR0xSQ0hnampaSlRYN0VIaHVEN0ZjaFJkbW9HV1h1NGpZRUE?oc=5"
-          },
-          {
-            "keyword": "受賞",
-            "title": "アップル、2026年「App Store Awards」受賞作17本を発表――「アークナイツ：エンドフィールド」など - ケータイ Watch",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBxc2JPejdMUjB2YlNzbEJyaVE5Y21LVVZuMDVDQV85dHhpUzh2SEFOOFcwYnNKdnp6eWdxZVlJblJ1MGdsTk40X0U1Vm1HcmpaN2dCbkhvdEpQZG9mZWxRS2p3QlVfblU?oc=5"
-          }
-        ],
+        "positives": [],
         "riskFlag": false
       }
     },
     "US:MSFT": {
-      "price": 454.1,
+      "price": 450.0,
       "prevClose": 467.1099853515625,
-      "changePct": -2.79,
+      "changePct": -3.66,
       "currency": "USD",
-      "ma_short": 506.63,
-      "ma_long": 510.28,
+      "ma_short": 506.47,
+      "ma_long": 510.22,
       "high52": 555.8,
       "low52": 352.83,
-      "asOf": "2026-12-04T15:39:59+00:00",
+      "asOf": "2026-12-04T21:00:01+00:00",
       "name": "Microsoft",
       "yuutaiWarning": false,
       "analysis": {
-        "score": 40,
-        "rating": "watch",
+        "score": 38,
+        "rating": "caution",
         "reasons": [
           {
             "text": "株価と25日線・75日線の並び（株価<25日線、25日線<75日線）",
@@ -246,48 +247,54 @@
           },
           {
             "text": "75日線の傾き（20日で+2.0%）",
-            "pts": 10.2,
+            "pts": 10.1,
             "max": 15
           },
           {
-            "text": "52週高値の82%の位置",
-            "pts": 7.8,
+            "text": "52週高値の81%の位置",
+            "pts": 7.3,
             "max": 20
           },
           {
-            "text": "半年の値上がり率 +9.0%",
-            "pts": 6.0,
+            "text": "半年の値上がり率 +8.0%",
+            "pts": 5.3,
             "max": 20
           },
           {
             "text": "値動きの荒さ（年率換算 29%）",
-            "pts": 15.7,
+            "pts": 15.5,
             "max": 20
           }
         ],
         "warnings": [
           "株価が75日線を下回っています",
-          "直近20営業日で -15.3% 下落しています"
+          "直近20営業日で -16.0% 下落しています"
         ]
       },
       "news": {
         "checked": true,
         "count": 8,
         "warnings": [],
-        "positives": [],
+        "positives": [
+          {
+            "keyword": "提携",
+            "title": "Danaher社がMicrosoft社と提携、科学機器の自律的な連携とラボの高度インテリジェント化を目指す - 日経バイオテクONLINE",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE11SzBhX1ZiZkVUWmVlejRQWFNhcUF3OHUwMHF2UXFPQVktY3JoR0hVT3FGUC1seUF2eEZCdGpRSVU4d3NldnhxSlJSM0JYZmM5MTlMOERVR3E5X0JfeHFxYTJJYzBUQQ?oc=5"
+          }
+        ],
         "riskFlag": false
       }
     },
     "US:KO": {
-      "price": 95.915,
+      "price": 95.72,
       "prevClose": 94.8499984741211,
-      "changePct": 1.12,
+      "changePct": 0.92,
       "currency": "USD",
-      "ma_short": 96.49,
+      "ma_short": 96.48,
       "ma_long": 91.76,
       "high52": 99.48,
       "low52": 67.54,
-      "asOf": "2026-12-04T15:40:00+00:00",
+      "asOf": "2026-12-04T21:00:02+00:00",
       "name": "コカ・コーラ",
       "yuutaiWarning": false,
       "analysis": {
@@ -306,12 +313,12 @@
           },
           {
             "text": "52週高値の96%の位置",
-            "pts": 17.6,
+            "pts": 17.5,
             "max": 20
           },
           {
-            "text": "半年の値上がり率 +20.7%",
-            "pts": 13.8,
+            "text": "半年の値上がり率 +20.4%",
+            "pts": 13.6,
             "max": 20
           },
           {
@@ -326,26 +333,20 @@
         "checked": true,
         "count": 8,
         "warnings": [],
-        "positives": [
-          {
-            "keyword": "提携",
-            "title": "コカ・コーラ、映画館大手リーガルと提携 ペプシコに新たな打撃 - Reuters",
-            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNY1k1QjktYldTQnZ3QVlLSEVwcHEtNlpiczlxU3luUnI2NlFYc3B3N3h0S28xSlJxM1Z1NXRwcndQOGJ4T21RVmNyV210U0NDVlFCYUNZS2RtZXdLVlhIb2hkSGh3UXZIX285RjltODJpTGp1RWVKeG1GWHdudVpGa2JhVGtQUVRpYmNUSS13Rnpadw?oc=5"
-          }
-        ],
+        "positives": [],
         "riskFlag": false
       }
     },
     "JP:3548": {
-      "price": 444.0,
-      "prevClose": 435.0,
-      "changePct": 2.07,
+      "price": 435.0,
+      "prevClose": 444.0,
+      "changePct": -2.03,
       "currency": "JPY",
-      "ma_short": 477.64,
-      "ma_long": 608.72,
+      "ma_short": 469.6,
+      "ma_long": 600.93,
       "high52": 814.0,
       "low52": 428.0,
-      "asOf": "2026-12-04T06:30:00+00:00",
+      "asOf": "2026-12-07T02:30:00+00:00",
       "name": "バロックジャパンリミテッド",
       "yuutaiWarning": false,
       "analysis": {
@@ -358,17 +359,17 @@
             "max": 25
           },
           {
-            "text": "75日線の傾き（20日で-10.6%）",
+            "text": "75日線の傾き（20日で-10.8%）",
             "pts": 0.0,
             "max": 15
           },
           {
-            "text": "52週高値の55%の位置",
+            "text": "52週高値の53%の位置",
             "pts": 0.0,
             "max": 20
           },
           {
-            "text": "半年の値上がり率 -38.8%",
+            "text": "半年の値上がり率 -39.2%",
             "pts": 0.0,
             "max": 20
           },
@@ -379,8 +380,7 @@
           }
         ],
         "warnings": [
-          "株価が75日線を下回っています",
-          "直近20営業日で -13.1% 下落しています"
+          "株価が75日線を下回っています"
         ]
       },
       "news": {
@@ -393,9 +393,9 @@
             "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdzQwUklEd18wX29RTG1mQ2pLVVhMTUpoOXJEbDlCOGcyRmt0cFBKM2FfNWV1ZUFsMHdjelJYSEkzMzNNUHFCaHZ0Vlp6Mlp5emNmSHhRQk4tNXV0eHY0T0xuck05VjRlTXctdXBFUVBVOGxwbTgxZVdjZ281aWdfWTNn?oc=5"
           },
           {
-            "keyword": "下方修正",
-            "title": "バロックジャパン、27年2月期中間は9億円の営業赤字 「アズール」の苦戦響き、通期予想も下方修正 - Yahoo!ニュース",
-            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yTkgwZzJzckM3ZVNmVDh2dlFiaGJ5R2RCbURwUVdaQndETm5oQTR6TmNIN1k0UDN0XzFIQ3VDMGxOMnQyRXZyRlF5Q0F1WWk0SHlSSEVtbWRNaUhuaDM1UXlDWXItM05ZalRydVFQcUNSTjJtVGVoUDlFcjZGTzA?oc=5"
+            "keyword": "赤字",
+            "title": "バロックジャパンリミテッド（3548）配当38円＋優待で\"実質利回り17%\"、それでも株価は上場来安値。赤字でも配当を守る会社の「手元資金」はあと何年もつのか、本気で計算した｜日本個別株デューデリジェンスセンター - note",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBac1djd3ZVRkZNSWZ0VDEwVWhaQkd1R2YyTjFnd2c0bEVOSU9KMXpSbmFuSmRFOTZVLVRMTURJQnJLYzhxakpxZmd4aVdjSE1UN1FBME5SOHhic0k?oc=5"
           }
         ],
         "positives": [],
@@ -403,15 +403,15 @@
       }
     },
     "JP:8267": {
-      "price": 1170.0,
-      "prevClose": 1166.0,
-      "changePct": 0.34,
+      "price": 1142.5,
+      "prevClose": 1170.0,
+      "changePct": -2.35,
       "currency": "JPY",
-      "ma_short": 1228.8,
-      "ma_long": 1271.31,
-      "high52": 2622.5,
+      "ma_short": 1228.54,
+      "ma_long": 1265.21,
+      "high52": 2508.0,
       "low52": 1119.5,
-      "asOf": "2026-12-04T06:30:00+00:00",
+      "asOf": "2026-12-07T02:30:00+00:00",
       "name": "イオン",
       "yuutaiWarning": false,
       "analysis": {
@@ -424,23 +424,23 @@
             "max": 25
           },
           {
-            "text": "75日線の傾き（20日で-2.8%）",
+            "text": "75日線の傾き（20日で-3.0%）",
             "pts": 0.0,
             "max": 15
           },
           {
-            "text": "52週高値の45%の位置",
+            "text": "52週高値の46%の位置",
             "pts": 0.0,
             "max": 20
           },
           {
-            "text": "半年の値上がり率 -15.9%",
+            "text": "半年の値上がり率 -15.3%",
             "pts": 0.0,
             "max": 20
           },
           {
-            "text": "値動きの荒さ（年率換算 41%）",
-            "pts": 9.7,
+            "text": "値動きの荒さ（年率換算 40%）",
+            "pts": 9.9,
             "max": 20
           }
         ],
@@ -463,19 +463,19 @@
       }
     },
     "JP:9119": {
-      "price": 1586.0,
-      "prevClose": 1575.0,
-      "changePct": 0.7,
+      "price": 1595.0,
+      "prevClose": 1586.0,
+      "changePct": 0.57,
       "currency": "JPY",
-      "ma_short": 1602.12,
-      "ma_long": 1661.44,
+      "ma_short": 1597.88,
+      "ma_long": 1661.71,
       "high52": 1909.0,
       "low52": 1381.0,
-      "asOf": "2026-12-04T06:30:00+00:00",
+      "asOf": "2026-12-07T02:30:00+00:00",
       "name": "飯野海運",
       "yuutaiWarning": false,
       "analysis": {
-        "score": 33,
+        "score": 37,
         "rating": "caution",
         "reasons": [
           {
@@ -484,18 +484,18 @@
             "max": 25
           },
           {
-            "text": "75日線の傾き（20日で+1.2%）",
-            "pts": 6.0,
+            "text": "75日線の傾き（20日で+1.1%）",
+            "pts": 5.7,
             "max": 15
           },
           {
-            "text": "52週高値の83%の位置",
-            "pts": 8.7,
+            "text": "52週高値の84%の位置",
+            "pts": 9.0,
             "max": 20
           },
           {
-            "text": "半年の値上がり率 +0.8%",
-            "pts": 0.6,
+            "text": "半年の値上がり率 +7.0%",
+            "pts": 4.7,
             "max": 20
           },
           {
@@ -512,20 +512,26 @@
         "checked": true,
         "count": 8,
         "warnings": [],
-        "positives": [],
+        "positives": [
+          {
+            "keyword": "上方修正",
+            "title": "飯野海運（9119）、通期業績予想を上方修正 ケミカルタンカー・ドライバルク船の堅調な市況が寄与 - ログミーFinance",
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TQ1ZVYnBscEZyZEtkWUJYUHBrSUdaTGZOc1A0VElRTGZTdy1pVEVmSGxsVjZiZFMtR3cwV2J1aW9ZN19LU0QyWFZ3cWNfRVBqZ2c?oc=5"
+          }
+        ],
         "riskFlag": false
       }
     },
     "JP:9769": {
-      "price": 2351.0,
-      "prevClose": 2343.0,
-      "changePct": 0.34,
+      "price": 2342.0,
+      "prevClose": 2351.0,
+      "changePct": -0.38,
       "currency": "JPY",
-      "ma_short": 2386.64,
-      "ma_long": 2505.76,
+      "ma_short": 2380.44,
+      "ma_long": 2497.51,
       "high52": 2776.0,
       "low52": 2273.0,
-      "asOf": "2026-12-04T06:30:00+00:00",
+      "asOf": "2026-12-07T02:18:02+00:00",
       "name": "学究社",
       "yuutaiWarning": false,
       "analysis": {
@@ -538,17 +544,17 @@
             "max": 25
           },
           {
-            "text": "75日線の傾き（20日で-2.7%）",
+            "text": "75日線の傾き（20日で-2.9%）",
             "pts": 0.0,
             "max": 15
           },
           {
-            "text": "52週高値の85%の位置",
-            "pts": 9.8,
+            "text": "52週高値の84%の位置",
+            "pts": 9.6,
             "max": 20
           },
           {
-            "text": "半年の値上がり率 -7.1%",
+            "text": "半年の値上がり率 -4.8%",
             "pts": 0.0,
             "max": 20
           },
@@ -568,18 +574,13 @@
         "warnings": [
           {
             "keyword": "減益",
-            "title": "学究社、上期経常が9％減益で着地・7-9月期も10％減益 - 株探",
-            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5neXZxVndxQjBPVkVVWjYxNGRCS1hkcG5jU1lhb3lwZzdPcVFKckdIZ3hIcHY3Xy1nbVJTclRZVVZkUFBuYW16WnlqVWVSV3kyLXc?oc=5"
-          },
-          {
-            "keyword": "減益",
             "title": "【決算速報】学究社、上期経常が9％減益で着地・7-9月期も10％減益(株探ニュース) - Yahoo!ファイナンス",
             "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUmdkMFNVc0tBMjdLSkw2M3d6LWY5VWZaYno2RE5YeDZKN1BpamxPR2pMZG5ydUxieFlmeGluR2paYVNuQzEzUWMweDFxdHpBSkhvUjV4MW5jRkxMS0gxSmFRakNfY2pqdENkcldjd0pQdnhRa053UGhvQWFVRW5KdGhuMUZHNHc?oc=5"
           },
           {
-            "keyword": "赤字",
-            "title": "学究社、4-6月期(1Q)経常は赤字縮小で着地 - 株探",
-            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vXzNkRllleWptQU11NVdDa1VmaHUwYjI1QjI0US1iZjFlbTJzeDdLejQ1LWZOY2pJWjN6LS1KRjduWnMxTDBKcDk4NUJlWlNiMEE?oc=5"
+            "keyword": "減益",
+            "title": "学究社、上期経常が9％減益で着地・7-9月期も10％減益 - 株探",
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5neXZxVndxQjBPVkVVWjYxNGRCS1hkcG5jU1lhb3lwZzdPcVFKckdIZ3hIcHY3Xy1nbVJTclRZVVZkUFBuYW16WnlqVWVSV3kyLXc?oc=5"
           }
         ],
         "positives": [],
