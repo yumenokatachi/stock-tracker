@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-10T09:52:21.193026+00:00",
+  "updated": "2026-12-10T23:44:44.453077+00:00",
   "fx": {
-    "USDJPY": 161.107
+    "USDJPY": 161.57
   },
   "prices": {
     "JP:7203": {
@@ -54,8 +54,8 @@
         "warnings": [
           {
             "keyword": "赤字",
-            "title": "習近平「EVの誤算」に世界がとばっちり！VW大赤字も「トヨタが健闘」しているワケ（ダイヤモンド・オンライン） - Yahoo!ニュース",
-            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQdVNjU0VIWXNCTm50TExITTBDRE96MXFBR1JUNEJxOExPQWM1OTdqMnlUMkx5dWN3UDRZcmpzeEIwX19lYVY1dk5zUTdXSlhUSDNLVmRURHpUWHU3Tzc2NjhuT05mS015UDdVU0QtSGxJUmF6ZmpOZXBUZzJHdFk?oc=5"
+            "title": "習近平「EVの誤算」に世界がとばっちり！VW大赤字も「トヨタが健闘」しているワケ | 今週のキーワード 真壁昭夫 - ダイヤモンド・オンライン",
+            "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9GSV94b3BoRFR2SzhWZ1VMekJ0V1FSY3VzaDJWZlhKQnFQWHZZWlVNUGlqeTNVZ3plXzVEcjNGZjBaYl9aYkZHeG55dlM?oc=5"
           }
         ],
         "positives": [],
@@ -164,6 +164,11 @@
         "warnings": [],
         "positives": [
           {
+            "keyword": "提携",
+            "title": "三菱商事、ベトナム食品のマサングループと戦略提携 成長市場を開拓 - 日本経済新聞",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZMHZvMW1NUXVvakwzTlRZTWFDVFdhRUQ3QWtJTmowbF9ZUkc2cmdoblhGYkc5NUJNNFV6M3k1LUt2Mlh4ejl3dFhvV3phcGNYOVJzX1Jxa1JSVDJ4NHNnUS0tQkdXMGllbTVPMw?oc=5"
+          },
+          {
             "keyword": "自社株買い",
             "title": "三菱商事の「1兆円自社株買い」は何を意味するのか？日本企業の株主還元ラッシュが2027年も続くと考える3つの理由 - note",
             "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FNTVLS25iVWhHSWJjeDdNdFNXUmhtS1BlX195djF3elRTU28xeDhLNDlnZlI0dHYteC1OSjdnb3U4Zmc3UFJrdDV6NU8yc3pSNXJ3ZUF4bDlNOVU?oc=5"
@@ -172,50 +177,55 @@
             "keyword": "自社株買い",
             "title": "三菱商事株が1週間で1割安、1兆円の自社株買いで株主のメリットは？ - 財経新聞",
             "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9kWTVYTjNYaHI5LU1XTFc2QXNRQzVnTnJiajdFX2FVY0UyR3RGaTlUeXMwZV9NRllCVG5kam05ZlZJckhyVG92ODRVb2djX0phM1daOEQwdmxLUmh1MkdhQVFia9IBaEFVX3lxTE0tbmlBR3JvTndWMFlSSFY1aTJlMmpwUHVaSGhVdGxTQ1hEVFB0dTVEX0RkSU92WEJNdFZoSHlOVmRSSGxTc3o4b0NGUUNXOElmeThvTDBPS09CNHVGS3hUYUd5Y0VxMElG?oc=5"
+          },
+          {
+            "keyword": "自社株買い",
+            "title": "【累進配当】三菱商事の年間配当金は5期で50円から110円に、今期は125円の予想。上限1兆円の自社株買いも - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iQ29BWDRteU9BR3BJWjVRV0hZdmFhakJfeDFFY1kzWE9iSEVDQjlyZHVsREVuSWpaRFJYU3dzbXVhY3pHU2t2YWg5bXctWS1sUUoyUm92Qi1vVmU4bmdNLXp0ODkxbHlJTXhjMzBGZnJtaDRockZTWm53eEN1aUU?oc=5"
           }
         ],
         "riskFlag": false
       }
     },
     "US:AAPL": {
-      "price": 352.27,
-      "prevClose": 354.04998779296875,
-      "changePct": -0.5,
+      "price": 341.43,
+      "prevClose": 352.2699890136719,
+      "changePct": -3.08,
       "currency": "USD",
-      "ma_short": 350.91,
-      "ma_long": 339.67,
+      "ma_short": 350.59,
+      "ma_long": 340.09,
       "high52": 358.54,
       "low52": 246.63,
-      "asOf": "2026-12-09T21:00:01+00:00",
+      "asOf": "2026-12-10T21:00:01+00:00",
       "name": "Apple",
       "yuutaiWarning": false,
       "analysis": {
-        "score": 92,
+        "score": 81,
         "rating": "candidate",
         "reasons": [
           {
-            "text": "株価と25日線・75日線の並び（株価>25日線、25日線>75日線）",
-            "pts": 25.0,
+            "text": "株価と25日線・75日線の並び（株価<25日線、25日線>75日線）",
+            "pts": 20.0,
             "max": 25
           },
           {
-            "text": "75日線の傾き（20日で+3.1%）",
+            "text": "75日線の傾き（20日で+3.2%）",
             "pts": 15.0,
             "max": 15
           },
           {
-            "text": "52週高値の98%の位置",
-            "pts": 18.8,
+            "text": "52週高値の95%の位置",
+            "pts": 16.8,
             "max": 20
           },
           {
-            "text": "半年の値上がり率 +20.8%",
-            "pts": 13.9,
+            "text": "半年の値上がり率 +15.5%",
+            "pts": 10.3,
             "max": 20
           },
           {
-            "text": "値動きの荒さ（年率換算 20%）",
-            "pts": 19.8,
+            "text": "値動きの荒さ（年率換算 21%）",
+            "pts": 19.3,
             "max": 20
           }
         ],
@@ -230,19 +240,19 @@
       }
     },
     "US:MSFT": {
-      "price": 457.89,
-      "prevClose": 476.8800048828125,
-      "changePct": -3.98,
+      "price": 441.6,
+      "prevClose": 457.8900146484375,
+      "changePct": -3.56,
       "currency": "USD",
-      "ma_short": 500.2,
-      "ma_long": 509.44,
+      "ma_short": 495.64,
+      "ma_long": 508.77,
       "high52": 555.8,
       "low52": 352.83,
-      "asOf": "2026-12-09T21:00:01+00:00",
+      "asOf": "2026-12-10T21:00:01+00:00",
       "name": "Microsoft",
       "yuutaiWarning": false,
       "analysis": {
-        "score": 36,
+        "score": 30,
         "rating": "caution",
         "reasons": [
           {
@@ -251,59 +261,59 @@
             "max": 25
           },
           {
-            "text": "75日線の傾き（20日で+0.6%）",
-            "pts": 3.2,
+            "text": "75日線の傾き（20日で+0.2%）",
+            "pts": 0.9,
             "max": 15
           },
           {
-            "text": "52週高値の82%の位置",
-            "pts": 8.3,
+            "text": "52週高値の79%の位置",
+            "pts": 6.3,
             "max": 20
           },
           {
-            "text": "半年の値上がり率 +15.2%",
-            "pts": 10.2,
+            "text": "半年の値上がり率 +13.1%",
+            "pts": 8.8,
             "max": 20
           },
           {
-            "text": "値動きの荒さ（年率換算 31%）",
-            "pts": 14.5,
+            "text": "値動きの荒さ（年率換算 32%）",
+            "pts": 14.1,
             "max": 20
           }
         ],
         "warnings": [
           "株価が75日線を下回っています",
-          "直近20営業日で -14.1% 下落しています"
+          "直近20営業日で -15.3% 下落しています"
         ]
       },
       "news": {
         "checked": true,
         "count": 8,
-        "warnings": [],
-        "positives": [
+        "warnings": [
           {
-            "keyword": "受賞",
-            "title": "アバナード、アクセンチュアと2026 Microsoft Japan Partner of the Year Awardsで「Japan Country Award」を共同受賞 - PR TIMES",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wSk1xRzlXVjkwMVNxX2ZOTzR5ZEMzNTBNLUpzVXhGYU45X1NhcmYzc2FmbkZySXVCaXJIc2J6ZHdYblNNUjNydjA2UVliXy1kSjc5SDd4SmZSdlBtd01TT2JjSzVyOUppNVE?oc=5"
+            "keyword": "希望退職",
+            "title": "辞めるつもりのなかった私が56歳でマイクロソフトの希望退職に応じた理由 - Business Insider Japan",
+            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN0pPcHY0Z0ZzV1JudVU5eUlvVF8zUXBCX0JaTVlzcDNiSnI0Tm1MaEZqMlptWHVsWmVSZWRJWDZzZDR1dHlJbUJydHMtZENKMGJ6azh0U1RpRWtBa1AtU05Ma0doMFlGQWVyX0g4SS14Q21uZUFZT0J5MS05YU9uVlF4LXVOc0NnWXVOR2h6TDFkS1BkVjVDcThZN0VnNjhQbUJCS3l4NzR3Nm5pcWNDeEFSZXdKXzdv?oc=5"
           }
         ],
-        "riskFlag": false
+        "positives": [],
+        "riskFlag": true
       }
     },
     "US:KO": {
-      "price": 96.08,
-      "prevClose": 97.05000305175781,
-      "changePct": -1.0,
+      "price": 95.18,
+      "prevClose": 96.08000183105469,
+      "changePct": -0.94,
       "currency": "USD",
-      "ma_short": 96.67,
-      "ma_long": 91.97,
+      "ma_short": 96.65,
+      "ma_long": 92.02,
       "high52": 99.48,
       "low52": 67.54,
-      "asOf": "2026-12-09T21:00:02+00:00",
+      "asOf": "2026-12-10T21:00:02+00:00",
       "name": "コカ・コーラ",
       "yuutaiWarning": false,
       "analysis": {
-        "score": 81,
+        "score": 80,
         "rating": "candidate",
         "reasons": [
           {
@@ -312,18 +322,18 @@
             "max": 25
           },
           {
-            "text": "75日線の傾き（20日で+2.6%）",
-            "pts": 13.0,
+            "text": "75日線の傾き（20日で+2.5%）",
+            "pts": 12.5,
             "max": 15
           },
           {
-            "text": "52週高値の97%の位置",
-            "pts": 17.7,
+            "text": "52週高値の96%の位置",
+            "pts": 17.1,
             "max": 20
           },
           {
-            "text": "半年の値上がり率 +14.9%",
-            "pts": 10.0,
+            "text": "半年の値上がり率 +15.3%",
+            "pts": 10.2,
             "max": 20
           },
           {
@@ -566,6 +576,11 @@
             "keyword": "赤字",
             "title": "学究社、4-6月期(1Q)経常は赤字縮小で着地 - 株探",
             "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vXzNkRllleWptQU11NVdDa1VmaHUwYjI1QjI0US1iZjFlbTJzeDdLejQ1LWZOY2pJWjN6LS1KRjduWnMxTDBKcDk4NUJlWlNiMEE?oc=5"
+          },
+          {
+            "keyword": "減益",
+            "title": "学究社、上期経常が9％減益で着地・7-9月期も10％減益 - 株探",
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5neXZxVndxQjBPVkVVWjYxNGRCS1hkcG5jU1lhb3lwZzdPcVFKckdIZ3hIcHY3Xy1nbVJTclRZVVZkUFBuYW16WnlqVWVSV3kyLXc?oc=5"
           }
         ],
         "positives": [
