@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T08:33:42.982909+00:00",
+  "updated": "2026-12-12T15:09:30.170976+00:00",
   "priceMax": 1000,
   "universeCount": 225,
   "matchCount": 5,
@@ -8,17 +8,17 @@
       "market": "JP",
       "code": "9434",
       "name": "SB",
-      "price": 240.8,
+      "price": 244.6,
       "score": 88,
-      "volAnnualPct": 20.8,
+      "volAnnualPct": 20.7,
       "rangePct": 21.2,
       "high52": 251.6,
       "low52": 203.3,
-      "ma_long": 239.88,
+      "ma_long": 240.46,
       "reasons": [
         {
           "text": "値動きの荒さ（年率換算 21%）",
-          "pts": 44.3,
+          "pts": 44.5,
           "max": 55
         },
         {
@@ -32,17 +32,17 @@
       "market": "JP",
       "code": "9432",
       "name": "NTT",
-      "price": 173.5,
-      "score": 83,
-      "volAnnualPct": 22.4,
+      "price": 175.7,
+      "score": 85,
+      "volAnnualPct": 21.5,
       "rangePct": 23.0,
       "high52": 180.0,
       "low52": 142.8,
-      "ma_long": 170.7,
+      "ma_long": 171.6,
       "reasons": [
         {
           "text": "値動きの荒さ（年率換算 22%）",
-          "pts": 41.4,
+          "pts": 43.0,
           "max": 55
         },
         {
@@ -54,43 +54,19 @@
     },
     {
       "market": "JP",
-      "code": "3861",
-      "name": "王子HD",
-      "price": 840.5,
-      "score": 80,
-      "volAnnualPct": 22.9,
-      "rangePct": 25.1,
-      "high52": 987.9,
-      "low52": 767.9,
-      "ma_long": 846.94,
-      "reasons": [
-        {
-          "text": "値動きの荒さ（年率換算 23%）",
-          "pts": 40.6,
-          "max": 55
-        },
-        {
-          "text": "52週の値幅（中心値の25%）",
-          "pts": 39.3,
-          "max": 45
-        }
-      ]
-    },
-    {
-      "market": "JP",
       "code": "9008",
       "name": "京王",
-      "price": 729.2,
+      "price": 732.9,
       "score": 80,
-      "volAnnualPct": 26.1,
+      "volAnnualPct": 25.9,
       "rangePct": 16.2,
       "high52": 843.8,
       "low52": 717.7,
-      "ma_long": 767.58,
+      "ma_long": 765.36,
       "reasons": [
         {
           "text": "値動きの荒さ（年率換算 26%）",
-          "pts": 34.7,
+          "pts": 35.0,
           "max": 55
         },
         {
@@ -102,19 +78,43 @@
     },
     {
       "market": "JP",
-      "code": "5401",
-      "name": "日本製鉄",
-      "price": 683.7,
-      "score": 76,
+      "code": "3861",
+      "name": "王子HD",
+      "price": 844.7,
+      "score": 79,
       "volAnnualPct": 23.1,
-      "rangePct": 28.1,
-      "high52": 704.6,
-      "low52": 531.0,
-      "ma_long": 673.08,
+      "rangePct": 25.1,
+      "high52": 987.9,
+      "low52": 767.9,
+      "ma_long": 845.82,
       "reasons": [
         {
           "text": "値動きの荒さ（年率換算 23%）",
-          "pts": 40.1,
+          "pts": 40.2,
+          "max": 55
+        },
+        {
+          "text": "52週の値幅（中心値の25%）",
+          "pts": 39.3,
+          "max": 45
+        }
+      ]
+    },
+    {
+      "market": "JP",
+      "code": "5401",
+      "name": "日本製鉄",
+      "price": 670.0,
+      "score": 77,
+      "volAnnualPct": 22.5,
+      "rangePct": 28.1,
+      "high52": 704.6,
+      "low52": 531.0,
+      "ma_long": 673.8,
+      "reasons": [
+        {
+          "text": "値動きの荒さ（年率換算 23%）",
+          "pts": 41.2,
           "max": 55
         },
         {
