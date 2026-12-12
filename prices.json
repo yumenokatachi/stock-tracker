@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-11T11:02:02.219391+00:00",
+  "updated": "2026-12-12T00:09:57.953742+00:00",
   "fx": {
-    "USDJPY": 161.174
+    "USDJPY": 161.37
   },
   "prices": {
     "JP:7203": {
@@ -49,8 +49,11 @@
         "warnings": []
       },
       "news": {
-        "checked": false,
-        "error": "HTTP Error 429: Too Many Requests"
+        "checked": true,
+        "count": 8,
+        "warnings": [],
+        "positives": [],
+        "riskFlag": false
       }
     },
     "JP:9432": {
@@ -98,8 +101,17 @@
         "warnings": []
       },
       "news": {
-        "checked": false,
-        "error": "HTTP Error 429: Too Many Requests"
+        "checked": true,
+        "count": 8,
+        "warnings": [
+          {
+            "keyword": "事故",
+            "title": "NTTアノード、電力保守の技能競技会 現場力高め事故防止 - 日本経済新聞",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IT2N4bXdiNXlobElqLVFBcURlQi1XMHdiY0RsZU9hM2xObGpyUFVhZ0JaLTJqa0wyemRHT0ZrdXNla2wyaF9QRVhaQjVncGxSQWw4ZmtVN0J4ZFZvNUdOLWdXRXFweXd2cEZrRA?oc=5"
+          }
+        ],
+        "positives": [],
+        "riskFlag": true
       }
     },
     "JP:8058": {
@@ -147,29 +159,43 @@
         "warnings": []
       },
       "news": {
-        "checked": false,
-        "error": "HTTP Error 429: Too Many Requests"
+        "checked": true,
+        "count": 8,
+        "warnings": [],
+        "positives": [
+          {
+            "keyword": "提携",
+            "title": "三菱商事、ベトナム食品のマサングループと戦略提携 成長市場を開拓 - 日本経済新聞",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZMHZvMW1NUXVvakwzTlRZTWFDVFdhRUQ3QWtJTmowbF9ZUkc2cmdoblhGYkc5NUJNNFV6M3k1LUt2Mlh4ejl3dFhvV3phcGNYOVJzX1Jxa1JSVDJ4NHNnUS0tQkdXMGllbTVPMw?oc=5"
+          },
+          {
+            "keyword": "自社株買い",
+            "title": "三菱商事株が1週間で1割安、1兆円の自社株買いで株主のメリットは？ - 財経新聞",
+            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9kWTVYTjNYaHI5LU1XTFc2QXNRQzVnTnJiajdFX2FVY0UyR3RGaTlUeXMwZV9NRllCVG5kam05ZlZJckhyVG92ODRVb2djX0phM1daOEQwdmxLUmh1MkdhQVFia9IBaEFVX3lxTE0tbmlBR3JvTndWMFlSSFY1aTJlMmpwUHVaSGhVdGxTQ1hEVFB0dTVEX0RkSU92WEJNdFZoSHlOVmRSSGxTc3o4b0NGUUNXOElmeThvTDBPS09CNHVGS3hUYUd5Y0VxMElG?oc=5"
+          }
+        ],
+        "riskFlag": false
       }
     },
     "US:AAPL": {
-      "price": 341.43,
-      "prevClose": 352.2699890136719,
-      "changePct": -3.08,
+      "price": 338.65,
+      "prevClose": 341.42999267578125,
+      "changePct": -0.81,
       "currency": "USD",
-      "ma_short": 350.59,
-      "ma_long": 340.09,
+      "ma_short": 350.37,
+      "ma_long": 340.43,
       "high52": 358.54,
       "low52": 246.63,
-      "asOf": "2026-12-10T21:00:01+00:00",
+      "asOf": "2026-12-11T21:00:01+00:00",
       "name": "Apple",
       "yuutaiWarning": false,
       "analysis": {
-        "score": 81,
+        "score": 72,
         "rating": "candidate",
         "reasons": [
           {
             "text": "株価と25日線・75日線の並び（株価<25日線、25日線>75日線）",
-            "pts": 20.0,
+            "pts": 10.0,
             "max": 25
           },
           {
@@ -178,13 +204,13 @@
             "max": 15
           },
           {
-            "text": "52週高値の95%の位置",
-            "pts": 16.8,
+            "text": "52週高値の94%の位置",
+            "pts": 16.3,
             "max": 20
           },
           {
-            "text": "半年の値上がり率 +15.5%",
-            "pts": 10.3,
+            "text": "半年の値上がり率 +16.3%",
+            "pts": 10.9,
             "max": 20
           },
           {
@@ -193,7 +219,9 @@
             "max": 20
           }
         ],
-        "warnings": []
+        "warnings": [
+          "株価が75日線を下回っています"
+        ]
       },
       "news": {
         "checked": true,
@@ -204,19 +232,19 @@
       }
     },
     "US:MSFT": {
-      "price": 441.6,
-      "prevClose": 457.8900146484375,
-      "changePct": -3.56,
+      "price": 439.91,
+      "prevClose": 441.6000061035156,
+      "changePct": -0.38,
       "currency": "USD",
-      "ma_short": 495.64,
-      "ma_long": 508.77,
+      "ma_short": 491.79,
+      "ma_long": 508.02,
       "high52": 555.8,
       "low52": 352.83,
-      "asOf": "2026-12-10T21:00:01+00:00",
+      "asOf": "2026-12-11T21:00:01+00:00",
       "name": "Microsoft",
       "yuutaiWarning": false,
       "analysis": {
-        "score": 30,
+        "score": 29,
         "rating": "caution",
         "reasons": [
           {
@@ -225,50 +253,59 @@
             "max": 25
           },
           {
-            "text": "75日線の傾き（20日で+0.2%）",
-            "pts": 0.9,
+            "text": "75日線の傾き（20日で-0.3%）",
+            "pts": 0.0,
             "max": 15
           },
           {
             "text": "52週高値の79%の位置",
-            "pts": 6.3,
+            "pts": 6.1,
             "max": 20
           },
           {
-            "text": "半年の値上がり率 +13.1%",
-            "pts": 8.8,
+            "text": "半年の値上がり率 +12.6%",
+            "pts": 8.4,
             "max": 20
           },
           {
             "text": "値動きの荒さ（年率換算 32%）",
-            "pts": 14.1,
+            "pts": 14.2,
             "max": 20
           }
         ],
         "warnings": [
           "株価が75日線を下回っています",
-          "直近20営業日で -15.3% 下落しています"
+          "直近20営業日で -15.9% 下落しています"
         ]
       },
       "news": {
-        "checked": false,
-        "error": "HTTP Error 429: Too Many Requests"
+        "checked": true,
+        "count": 8,
+        "warnings": [
+          {
+            "keyword": "希望退職",
+            "title": "辞めるつもりのなかった私が56歳でマイクロソフトの希望退職に応じた理由 - Business Insider Japan",
+            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN0pPcHY0Z0ZzV1JudVU5eUlvVF8zUXBCX0JaTVlzcDNiSnI0Tm1MaEZqMlptWHVsWmVSZWRJWDZzZDR1dHlJbUJydHMtZENKMGJ6azh0U1RpRWtBa1AtU05Ma0doMFlGQWVyX0g4SS14Q21uZUFZT0J5MS05YU9uVlF4LXVOc0NnWXVOR2h6TDFkS1BkVjVDcThZN0VnNjhQbUJCS3l4NzR3Nm5pcWNDeEFSZXdKXzdv?oc=5"
+          }
+        ],
+        "positives": [],
+        "riskFlag": true
       }
     },
     "US:KO": {
-      "price": 95.18,
-      "prevClose": 96.08000183105469,
-      "changePct": -0.94,
+      "price": 94.18,
+      "prevClose": 95.18000030517578,
+      "changePct": -1.05,
       "currency": "USD",
-      "ma_short": 96.65,
-      "ma_long": 92.02,
+      "ma_short": 96.59,
+      "ma_long": 92.07,
       "high52": 99.48,
       "low52": 67.54,
-      "asOf": "2026-12-10T21:00:02+00:00",
+      "asOf": "2026-12-11T21:00:03+00:00",
       "name": "コカ・コーラ",
       "yuutaiWarning": false,
       "analysis": {
-        "score": 80,
+        "score": 78,
         "rating": "candidate",
         "reasons": [
           {
@@ -277,18 +314,18 @@
             "max": 25
           },
           {
-            "text": "75日線の傾き（20日で+2.5%）",
-            "pts": 12.5,
+            "text": "75日線の傾き（20日で+2.4%）",
+            "pts": 12.2,
             "max": 15
           },
           {
-            "text": "52週高値の96%の位置",
-            "pts": 17.1,
+            "text": "52週高値の95%の位置",
+            "pts": 16.4,
             "max": 20
           },
           {
-            "text": "半年の値上がり率 +15.3%",
-            "pts": 10.2,
+            "text": "半年の値上がり率 +14.0%",
+            "pts": 9.3,
             "max": 20
           },
           {
@@ -366,6 +403,11 @@
             "keyword": "赤字",
             "title": "バロックジャパンリミテッド（3548）配当38円＋優待で\"実質利回り17%\"、それでも株価は上場来安値。赤字でも配当を守る会社の「手元資金」はあと何年もつのか、本気で計算した｜日本個別株デューデリジェンスセンター - note",
             "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBac1djd3ZVRkZNSWZ0VDEwVWhaQkd1R2YyTjFnd2c0bEVOSU9KMXpSbmFuSmRFOTZVLVRMTURJQnJLYzhxakpxZmd4aVdjSE1UN1FBME5SOHhic0k?oc=5"
+          },
+          {
+            "keyword": "下方修正",
+            "title": "バロックジャパン、27年2月期中間は9億円の営業赤字 「アズール」の苦戦響き、通期予想も下方修正 - WWDJAPAN",
+            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE54Wmd3ZnZObHB3b094QlFBRmxnX0psOHhGbUtBQ1JiTVpqNVpvbWRZczNEVWJlanpxM2Z6VzBoSi13Z0s4UDVUek9LbXF2VkE5TGJF?oc=5"
           }
         ],
         "positives": [],
@@ -535,11 +577,6 @@
             "keyword": "赤字",
             "title": "学究社、4-6月期(1Q)経常は赤字縮小で着地 - 株探",
             "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vXzNkRllleWptQU11NVdDa1VmaHUwYjI1QjI0US1iZjFlbTJzeDdLejQ1LWZOY2pJWjN6LS1KRjduWnMxTDBKcDk4NUJlWlNiMEE?oc=5"
-          },
-          {
-            "keyword": "減益",
-            "title": "学究社、上期経常が9％減益で着地・7-9月期も10％減益 - 株探",
-            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5neXZxVndxQjBPVkVVWjYxNGRCS1hkcG5jU1lhb3lwZzdPcVFKckdIZ3hIcHY3Xy1nbVJTclRZVVZkUFBuYW16WnlqVWVSV3kyLXc?oc=5"
           }
         ],
         "positives": [
