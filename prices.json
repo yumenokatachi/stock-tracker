@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-17T13:58:03.396289+00:00",
+  "updated": "2026-12-18T00:53:36.644850+00:00",
   "fx": {
-    "USDJPY": 161.268
+    "USDJPY": 161.388
   },
   "prices": {
     "JP:7203": {
-      "price": 3273.0,
-      "prevClose": 3319.0,
-      "changePct": -1.39,
+      "price": 3283.0,
+      "prevClose": 3273.0,
+      "changePct": 0.31,
       "currency": "JPY",
-      "ma_short": 3395.56,
-      "ma_long": 3178.27,
+      "ma_short": 3390.56,
+      "ma_long": 3181.02,
       "high52": 3944.0,
       "low52": 2686.0,
-      "asOf": "2026-12-17T06:30:00+00:00",
+      "asOf": "2026-12-18T00:38:29+00:00",
       "name": "トヨタ自動車",
       "yuutaiWarning": false,
       "analysis": {
-        "score": 65,
+        "score": 61,
         "rating": "watch",
         "reasons": [
           {
@@ -32,12 +32,12 @@
           },
           {
             "text": "52週高値の83%の位置",
-            "pts": 8.7,
+            "pts": 8.8,
             "max": 20
           },
           {
-            "text": "半年の値上がり率 +17.9%",
-            "pts": 11.9,
+            "text": "半年の値上がり率 +13.1%",
+            "pts": 8.7,
             "max": 20
           },
           {
@@ -49,27 +49,24 @@
         "warnings": []
       },
       "news": {
-        "checked": true,
-        "count": 8,
-        "warnings": [],
-        "positives": [],
-        "riskFlag": false
+        "checked": false,
+        "error": "HTTP Error 503: Service Unavailable"
       }
     },
     "JP:9432": {
-      "price": 173.1,
-      "prevClose": 173.3000030517578,
-      "changePct": -0.12,
+      "price": 173.5,
+      "prevClose": 173.10000610351562,
+      "changePct": 0.23,
       "currency": "JPY",
-      "ma_short": 170.93,
-      "ma_long": 171.96,
+      "ma_short": 171.17,
+      "ma_long": 172.03,
       "high52": 180.0,
       "low52": 142.8,
-      "asOf": "2026-12-17T06:30:00+00:00",
+      "asOf": "2026-12-18T00:38:43+00:00",
       "name": "NTT",
       "yuutaiWarning": false,
       "analysis": {
-        "score": 72,
+        "score": 73,
         "rating": "candidate",
         "reasons": [
           {
@@ -78,125 +75,96 @@
             "max": 25
           },
           {
-            "text": "75日線の傾き（20日で+1.9%）",
-            "pts": 9.3,
+            "text": "75日線の傾き（20日で+1.8%）",
+            "pts": 9.1,
             "max": 15
           },
           {
             "text": "52週高値の96%の位置",
-            "pts": 17.4,
+            "pts": 17.6,
             "max": 20
           },
           {
-            "text": "半年の値上がり率 +17.0%",
-            "pts": 11.3,
+            "text": "半年の値上がり率 +18.3%",
+            "pts": 12.2,
             "max": 20
           },
           {
             "text": "値動きの荒さ（年率換算 21%）",
-            "pts": 19.3,
+            "pts": 19.4,
             "max": 20
           }
         ],
         "warnings": []
       },
       "news": {
-        "checked": true,
-        "count": 8,
-        "warnings": [],
-        "positives": [],
-        "riskFlag": false
+        "checked": false,
+        "error": "HTTP Error 503: Service Unavailable"
       }
     },
     "JP:8058": {
-      "price": 4910.0,
-      "prevClose": 4946.0,
-      "changePct": -0.73,
+      "price": 5038.0,
+      "prevClose": 4910.0,
+      "changePct": 2.61,
       "currency": "JPY",
-      "ma_short": 5174.68,
-      "ma_long": 4969.03,
+      "ma_short": 5163.32,
+      "ma_long": 4973.04,
       "high52": 5882.0,
       "low52": 3512.0,
-      "asOf": "2026-12-17T06:30:00+00:00",
+      "asOf": "2026-12-18T00:38:54+00:00",
       "name": "三菱商事",
       "yuutaiWarning": false,
       "analysis": {
-        "score": 45,
+        "score": 58,
         "rating": "watch",
         "reasons": [
           {
             "text": "株価と25日線・75日線の並び（株価<25日線、25日線>75日線）",
-            "pts": 10.0,
+            "pts": 20.0,
             "max": 25
           },
           {
             "text": "75日線の傾き（20日で+2.1%）",
-            "pts": 10.5,
+            "pts": 10.7,
             "max": 15
           },
           {
-            "text": "52週高値の83%の位置",
-            "pts": 9.0,
+            "text": "52週高値の86%の位置",
+            "pts": 10.4,
             "max": 20
           },
           {
-            "text": "半年の値上がり率 +4.8%",
-            "pts": 3.2,
+            "text": "半年の値上がり率 +6.6%",
+            "pts": 4.4,
             "max": 20
           },
           {
             "text": "値動きの荒さ（年率換算 35%）",
-            "pts": 12.4,
+            "pts": 12.3,
             "max": 20
           }
         ],
-        "warnings": [
-          "株価が75日線を下回っています"
-        ]
+        "warnings": []
       },
       "news": {
-        "checked": true,
-        "count": 8,
-        "warnings": [],
-        "positives": [
-          {
-            "keyword": "提携",
-            "title": "マサン・グループと三菱商事、MCHの主力ブランドのグローバル展開に向けて戦略的提携 - 下野新聞社",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIQ3FpdWt4NnR6MWJaOFpHZ2VRcF92UXlRd0FCY3pRRHVhbkNKbjlKN3dFUmYxNS1VTDZSSkxKWWR2dkE2WTNtTy1majlWV3lhcTE3Nm81eVhZYXc?oc=5"
-          },
-          {
-            "keyword": "提携",
-            "title": "マサン・グループと三菱商事、MCHの主力ブランドのグローバル展開に向けて戦略的提携 (2026年12月17日掲載) - ライブドアニュース",
-            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9vaEo5bFZuQXFVZXB3RVBZbk9UczVJQ2R6VXZ0Uk1MMlBCcFZLeWFsdUIzSU1BUmdzN2I1bE9OUnZwRkxoMFN2dEYtVXJkcGl3X0VqZVlTX0FZbWhxODRHUklB?oc=5"
-          },
-          {
-            "keyword": "提携",
-            "title": "マサン・グループと三菱商事、MCHの主力ブランドのグローバル展開に向けて戦略的提携 - 千葉テレビ放送株式会社",
-            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0OHQ4dllDd3B6ZS1VblJOeFBDNmRkN0duWG5CR0hVZ20yU3R2UWZTbW5POEFfVXNwQW1OOWwtZFB1STBrbG1USnJkbjZlR0syTDlrd2ZxWTRMTnc0c2pF?oc=5"
-          },
-          {
-            "keyword": "提携",
-            "title": "東電の外部資本提携、伊藤忠や三菱商事などが参画に関心＝関係者 - Reuters",
-            "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZGhFRFVnN2VHM3BTd3lYbV9ORWluV1NEMkpoNjllSnd6T2NvZUo1ckFWR2VJR0NoOGFYVWh1N0V6aWREUC1oeVYtNFJRb2ZyTl9Tc0tIeVZnYlRhLWt6WHFhUU83b2tLOGhCaTAzTTg1MlEyb0JZb3JPbjNlc0hFeVZZWkhhdw?oc=5"
-          }
-        ],
-        "riskFlag": false
+        "checked": false,
+        "error": "HTTP Error 503: Service Unavailable"
       }
     },
     "US:AAPL": {
-      "price": 326.57,
-      "prevClose": 327.67999267578125,
-      "changePct": -0.34,
+      "price": 328.73,
+      "prevClose": 326.57000732421875,
+      "changePct": 0.66,
       "currency": "USD",
-      "ma_short": 348.18,
-      "ma_long": 340.91,
+      "ma_short": 347.11,
+      "ma_long": 340.95,
       "high52": 358.54,
       "low52": 246.63,
-      "asOf": "2026-12-16T21:00:01+00:00",
+      "asOf": "2026-12-17T21:00:01+00:00",
       "name": "Apple",
       "yuutaiWarning": false,
       "analysis": {
-        "score": 65,
+        "score": 64,
         "rating": "watch",
         "reasons": [
           {
@@ -205,13 +173,13 @@
             "max": 25
           },
           {
-            "text": "75日線の傾き（20日で+2.9%）",
-            "pts": 14.5,
+            "text": "75日線の傾き（20日で+2.7%）",
+            "pts": 13.7,
             "max": 15
           },
           {
-            "text": "52週高値の91%の位置",
-            "pts": 14.1,
+            "text": "52週高値の92%の位置",
+            "pts": 14.5,
             "max": 20
           },
           {
@@ -230,27 +198,24 @@
         ]
       },
       "news": {
-        "checked": true,
-        "count": 8,
-        "warnings": [],
-        "positives": [],
-        "riskFlag": false
+        "checked": false,
+        "error": "HTTP Error 503: Service Unavailable"
       }
     },
     "US:MSFT": {
-      "price": 422.29,
-      "prevClose": 422.2799987792969,
-      "changePct": 0.0,
+      "price": 439.2,
+      "prevClose": 422.2900085449219,
+      "changePct": 4.0,
       "currency": "USD",
-      "ma_short": 478.35,
-      "ma_long": 504.65,
+      "ma_short": 475.07,
+      "ma_long": 503.82,
       "high52": 555.8,
       "low52": 352.83,
-      "asOf": "2026-12-16T21:00:00+00:00",
+      "asOf": "2026-12-17T21:00:01+00:00",
       "name": "Microsoft",
       "yuutaiWarning": false,
       "analysis": {
-        "score": 26,
+        "score": 30,
         "rating": "caution",
         "reasons": [
           {
@@ -259,49 +224,46 @@
             "max": 25
           },
           {
-            "text": "75日線の傾き（20日で-1.4%）",
+            "text": "75日線の傾き（20日で-1.6%）",
             "pts": 0.0,
             "max": 15
           },
           {
-            "text": "52週高値の76%の位置",
-            "pts": 4.0,
+            "text": "52週高値の79%の位置",
+            "pts": 6.0,
             "max": 20
           },
           {
-            "text": "半年の値上がり率 +11.4%",
-            "pts": 7.6,
+            "text": "半年の値上がり率 +15.8%",
+            "pts": 10.5,
             "max": 20
           },
           {
-            "text": "値動きの荒さ（年率換算 32%）",
-            "pts": 14.1,
+            "text": "値動きの荒さ（年率換算 33%）",
+            "pts": 13.5,
             "max": 20
           }
         ],
         "warnings": [
           "株価が75日線を下回っています",
-          "直近20営業日で -16.6% 下落しています"
+          "直近20営業日で -13.6% 下落しています"
         ]
       },
       "news": {
-        "checked": true,
-        "count": 8,
-        "warnings": [],
-        "positives": [],
-        "riskFlag": false
+        "checked": false,
+        "error": "HTTP Error 503: Service Unavailable"
       }
     },
     "US:KO": {
-      "price": 93.14,
-      "prevClose": 93.33000183105469,
-      "changePct": -0.2,
+      "price": 92.79,
+      "prevClose": 93.13999938964844,
+      "changePct": -0.38,
       "currency": "USD",
-      "ma_short": 96.24,
-      "ma_long": 92.24,
+      "ma_short": 96.05,
+      "ma_long": 92.3,
       "high52": 99.48,
       "low52": 67.54,
-      "asOf": "2026-12-16T21:00:02+00:00",
+      "asOf": "2026-12-17T21:00:02+00:00",
       "name": "コカ・コーラ",
       "yuutaiWarning": false,
       "analysis": {
@@ -314,18 +276,18 @@
             "max": 25
           },
           {
-            "text": "75日線の傾き（20日で+2.1%）",
-            "pts": 10.5,
+            "text": "75日線の傾き（20日で+2.0%）",
+            "pts": 10.0,
             "max": 15
           },
           {
-            "text": "52週高値の94%の位置",
-            "pts": 15.8,
+            "text": "52週高値の93%の位置",
+            "pts": 15.5,
             "max": 20
           },
           {
-            "text": "半年の値上がり率 +16.5%",
-            "pts": 11.0,
+            "text": "半年の値上がり率 +16.9%",
+            "pts": 11.3,
             "max": 20
           },
           {
@@ -337,23 +299,20 @@
         "warnings": []
       },
       "news": {
-        "checked": true,
-        "count": 8,
-        "warnings": [],
-        "positives": [],
-        "riskFlag": false
+        "checked": false,
+        "error": "HTTP Error 503: Service Unavailable"
       }
     },
     "JP:3548": {
-      "price": 469.0,
-      "prevClose": 476.0,
-      "changePct": -1.47,
+      "price": 470.0,
+      "prevClose": 469.0,
+      "changePct": 0.21,
       "currency": "JPY",
-      "ma_short": 455.84,
-      "ma_long": 571.61,
+      "ma_short": 455.12,
+      "ma_long": 568.08,
       "high52": 814.0,
       "low52": 428.0,
-      "asOf": "2026-12-17T06:30:00+00:00",
+      "asOf": "2026-12-18T00:33:16+00:00",
       "name": "バロックジャパンリミテッド",
       "yuutaiWarning": false,
       "analysis": {
@@ -376,7 +335,7 @@
             "max": 20
           },
           {
-            "text": "半年の値上がり率 -35.5%",
+            "text": "半年の値上がり率 -35.4%",
             "pts": 0.0,
             "max": 20
           },
@@ -391,38 +350,24 @@
         ]
       },
       "news": {
-        "checked": true,
-        "count": 8,
-        "warnings": [
-          {
-            "keyword": "下方修正",
-            "title": "バロックジャパンリミテッド、27年2月期予想を大幅下方修正 上期は最終赤字に転落 - Fashionsnap.com",
-            "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdzQwUklEd18wX29RTG1mQ2pLVVhMTUpoOXJEbDlCOGcyRmt0cFBKM2FfNWV1ZUFsMHdjelJYSEkzMzNNUHFCaHZ0Vlp6Mlp5emNmSHhRQk4tNXV0eHY0T0xuck05VjRlTXctdXBFUVBVOGxwbTgxZVdjZ281aWdfWTNn?oc=5"
-          },
-          {
-            "keyword": "下方修正",
-            "title": "バロックジャパン、27年2月期中間は9億円の営業赤字 「アズール」の苦戦響き、通期予想も下方修正 - WWDJAPAN",
-            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE54Wmd3ZnZObHB3b094QlFBRmxnX0psOHhGbUtBQ1JiTVpqNVpvbWRZczNEVWJlanpxM2Z6VzBoSi13Z0s4UDVUek9LbXF2VkE5TGJF?oc=5"
-          }
-        ],
-        "positives": [],
-        "riskFlag": true
+        "checked": false,
+        "error": "HTTP Error 503: Service Unavailable"
       }
     },
     "JP:8267": {
-      "price": 1123.0,
-      "prevClose": 1123.5,
-      "changePct": -0.04,
+      "price": 1109.0,
+      "prevClose": 1123.0,
+      "changePct": -1.25,
       "currency": "JPY",
-      "ma_short": 1193.5,
-      "ma_long": 1240.01,
+      "ma_short": 1186.92,
+      "ma_long": 1236.74,
       "high52": 2508.0,
-      "low52": 1114.0,
-      "asOf": "2026-12-17T06:30:00+00:00",
+      "low52": 1109.0,
+      "asOf": "2026-12-18T00:39:39+00:00",
       "name": "イオン",
       "yuutaiWarning": false,
       "analysis": {
-        "score": 9,
+        "score": 10,
         "rating": "caution",
         "reasons": [
           {
@@ -431,17 +376,17 @@
             "max": 25
           },
           {
-            "text": "75日線の傾き（20日で-4.2%）",
+            "text": "75日線の傾き（20日で-4.3%）",
             "pts": 0.0,
             "max": 15
           },
           {
-            "text": "52週高値の45%の位置",
+            "text": "52週高値の44%の位置",
             "pts": 0.0,
             "max": 20
           },
           {
-            "text": "半年の値上がり率 -19.1%",
+            "text": "半年の値上がり率 -19.8%",
             "pts": 0.0,
             "max": 20
           },
@@ -452,31 +397,29 @@
           }
         ],
         "warnings": [
-          "株価が75日線を下回っています"
+          "株価が75日線を下回っています",
+          "直近20営業日で -11.2% 下落しています"
         ]
       },
       "news": {
-        "checked": true,
-        "count": 8,
-        "warnings": [],
-        "positives": [],
-        "riskFlag": false
+        "checked": false,
+        "error": "HTTP Error 503: Service Unavailable"
       }
     },
     "JP:9119": {
-      "price": 1542.0,
-      "prevClose": 1533.0,
-      "changePct": 0.59,
+      "price": 1557.0,
+      "prevClose": 1542.0,
+      "changePct": 0.97,
       "currency": "JPY",
-      "ma_short": 1586.32,
-      "ma_long": 1648.47,
+      "ma_short": 1583.56,
+      "ma_long": 1646.55,
       "high52": 1909.0,
       "low52": 1381.0,
-      "asOf": "2026-12-17T06:30:00+00:00",
+      "asOf": "2026-12-18T00:39:37+00:00",
       "name": "飯野海運",
       "yuutaiWarning": false,
       "analysis": {
-        "score": 30,
+        "score": 31,
         "rating": "caution",
         "reasons": [
           {
@@ -485,23 +428,23 @@
             "max": 25
           },
           {
-            "text": "75日線の傾き（20日で-0.4%）",
+            "text": "75日線の傾き（20日で-0.6%）",
             "pts": 0.0,
             "max": 15
           },
           {
-            "text": "52週高値の81%の位置",
-            "pts": 7.2,
+            "text": "52週高値の82%の位置",
+            "pts": 7.7,
             "max": 20
           },
           {
-            "text": "半年の値上がり率 +6.6%",
-            "pts": 4.4,
+            "text": "半年の値上がり率 +6.8%",
+            "pts": 4.5,
             "max": 20
           },
           {
             "text": "値動きの荒さ（年率換算 23%）",
-            "pts": 18.4,
+            "pts": 18.5,
             "max": 20
           }
         ],
@@ -510,38 +453,24 @@
         ]
       },
       "news": {
-        "checked": true,
-        "count": 8,
-        "warnings": [
-          {
-            "keyword": "事故",
-            "title": "飯野海運／イイノマリンサービスと運航船の火災事故想定し対応訓練 - 物流ニュースのLNEWS",
-            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CU2F4azZodHdJWlB3MHV1Ylh5bnFCOEREa2NSS09VeGZpMnpzV2FSRkN0ZHZzVGI2dDA4MFRnYmFmM0x0WVBPQmU5M3k4RklCaXB2Qg?oc=5"
-          },
-          {
-            "keyword": "火災",
-            "title": "飯野海運、ばら積み船の火災想定し連携体制確認 - LOGISTICS TODAY",
-            "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5MNEFvb1hXZFRvQnRDYlpNV2pKVC14LVUwY2wzdW5fOGY3RTVia2h6UnIxSGdQQ3hrZ2ttc2RjQXN6cENJcjF3bElB?oc=5"
-          }
-        ],
-        "positives": [],
-        "riskFlag": true
+        "checked": false,
+        "error": "HTTP Error 503: Service Unavailable"
       }
     },
     "JP:9769": {
-      "price": 2350.0,
-      "prevClose": 2371.0,
-      "changePct": -0.89,
+      "price": 2337.0,
+      "prevClose": 2350.0,
+      "changePct": -0.55,
       "currency": "JPY",
-      "ma_short": 2366.56,
-      "ma_long": 2470.57,
+      "ma_short": 2361.4,
+      "ma_long": 2466.63,
       "high52": 2776.0,
       "low52": 2273.0,
-      "asOf": "2026-12-17T06:30:00+00:00",
+      "asOf": "2026-12-18T00:39:25+00:00",
       "name": "学究社",
       "yuutaiWarning": false,
       "analysis": {
-        "score": 30,
+        "score": 29,
         "rating": "caution",
         "reasons": [
           {
@@ -555,12 +484,12 @@
             "max": 15
           },
           {
-            "text": "52週高値の85%の位置",
-            "pts": 9.8,
+            "text": "52週高値の84%の位置",
+            "pts": 9.5,
             "max": 20
           },
           {
-            "text": "半年の値上がり率 -6.6%",
+            "text": "半年の値上がり率 -6.9%",
             "pts": 0.0,
             "max": 20
           },
@@ -575,27 +504,8 @@
         ]
       },
       "news": {
-        "checked": true,
-        "count": 8,
-        "warnings": [
-          {
-            "keyword": "赤字",
-            "title": "学究社、4-6月期(1Q)経常は赤字縮小で着地 - 株探",
-            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vXzNkRllleWptQU11NVdDa1VmaHUwYjI1QjI0US1iZjFlbTJzeDdLejQ1LWZOY2pJWjN6LS1KRjduWnMxTDBKcDk4NUJlWlNiMEE?oc=5"
-          },
-          {
-            "keyword": "減益",
-            "title": "【決算速報】学究社、上期経常が9％減益で着地・7-9月期も10％減益(株探ニュース) - Yahoo!ファイナンス",
-            "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUmdkMFNVc0tBMjdLSkw2M3d6LWY5VWZaYno2RE5YeDZKN1BpamxPR2pMZG5ydUxieFlmeGluR2paYVNuQzEzUWMweDFxdHpBSkhvUjV4MW5jRkxMS0gxSmFRakNfY2pqdENkcldjd0pQdnhRa053UGhvQWFVRW5KdGhuMUZHNHc?oc=5"
-          },
-          {
-            "keyword": "減益",
-            "title": "学究社、上期経常が9％減益で着地・7-9月期も10％減益 - 株探",
-            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5neXZxVndxQjBPVkVVWjYxNGRCS1hkcG5jU1lhb3lwZzdPcVFKckdIZ3hIcHY3Xy1nbVJTclRZVVZkUFBuYW16WnlqVWVSV3kyLXc?oc=5"
-          }
-        ],
-        "positives": [],
-        "riskFlag": true
+        "checked": false,
+        "error": "HTTP Error 503: Service Unavailable"
       }
     }
   },
