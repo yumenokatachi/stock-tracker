@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-24T14:38:18.655673+00:00",
+  "updated": "2026-12-25T01:33:04.014924+00:00",
   "fx": {
-    "USDJPY": 161.881
+    "USDJPY": 161.916
   },
   "prices": {
     "JP:7203": {
-      "price": 3551.0,
-      "prevClose": 3595.0,
-      "changePct": -1.22,
+      "price": 3559.0,
+      "prevClose": 3551.0,
+      "changePct": 0.23,
       "currency": "JPY",
-      "ma_short": 3412.12,
-      "ma_long": 3201.58,
+      "ma_short": 3419.36,
+      "ma_long": 3207.47,
       "high52": 3944.0,
       "low52": 2686.0,
-      "asOf": "2026-12-24T06:30:00+00:00",
+      "asOf": "2026-12-25T01:18:02+00:00",
       "name": "トヨタ自動車",
       "yuutaiWarning": false,
       "analysis": {
-        "score": 80,
+        "score": 82,
         "rating": "candidate",
         "reasons": [
           {
@@ -32,17 +32,17 @@
           },
           {
             "text": "52週高値の90%の位置",
-            "pts": 13.4,
+            "pts": 13.5,
             "max": 20
           },
           {
-            "text": "半年の値上がり率 +27.9%",
-            "pts": 18.6,
+            "text": "半年の値上がり率 +29.8%",
+            "pts": 19.9,
             "max": 20
           },
           {
             "text": "値動きの荒さ（年率換算 43%）",
-            "pts": 8.3,
+            "pts": 8.7,
             "max": 20
           }
         ],
@@ -51,37 +51,31 @@
       "news": {
         "checked": true,
         "count": 8,
-        "warnings": [
-          {
-            "keyword": "リコール",
-            "title": "トヨタの大きな転換点、大規模リコール問題で豊田章男氏が突き当たった問題の核心 - JBpress",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZN2dDMHhSUUwyejZ3QTJpTWpuei14aUVDQm5pdVc0bWlHTEJlbTdyMFlOaHJ0aFNyMXEzYWZpT0Z1YjA3RzR6LTVlUDVld3ZNOHA3b0xn?oc=5"
-          }
-        ],
+        "warnings": [],
         "positives": [
           {
             "keyword": "提携",
-            "title": "トヨタと日産がエンジン提携交渉、自動車業界地図塗り替えの可能性も - 読売新聞",
-            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE10NTQ2eUUzdGhoVFpfdTJrNmNMSXQxb01Nang5ODQzR1JFaVZSdWNqbU1ZZFU1bDJ3cDFVM2stUTZseGxrcEZaZmxBdjdxQ2ROMVBaRUR0VnJKWFFwQ0lRWVNMeDA?oc=5"
+            "title": "日産 ホンダから資本提携の打診受ける トヨタも提携打診 | NHKニュース | 自動車、企業・経営 - NHKニュース",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1fT1d3Z3lRckNGR2tSdlM1c21aZUxxTm1qWVp4YjI1WnNYYURSOVpmeVBPc19oZ2ZqZ2wza3M0TWlFYnY1d2tqbEx0TE1reXhmV01zT09MdjY3aEJOOExV?oc=5"
           }
         ],
-        "riskFlag": true
+        "riskFlag": false
       }
     },
     "JP:9432": {
-      "price": 180.6,
-      "prevClose": 179.10000610351562,
-      "changePct": 0.84,
+      "price": 182.4,
+      "prevClose": 180.60000610351562,
+      "changePct": 1.0,
       "currency": "JPY",
-      "ma_short": 172.92,
-      "ma_long": 172.42,
-      "high52": 180.6,
+      "ma_short": 173.46,
+      "ma_long": 172.55,
+      "high52": 182.4,
       "low52": 142.8,
-      "asOf": "2026-12-24T06:30:00+00:00",
+      "asOf": "2026-12-25T01:18:05+00:00",
       "name": "NTT",
       "yuutaiWarning": false,
       "analysis": {
-        "score": 89,
+        "score": 90,
         "rating": "candidate",
         "reasons": [
           {
@@ -90,8 +84,8 @@
             "max": 25
           },
           {
-            "text": "75日線の傾き（20日で+1.6%）",
-            "pts": 8.0,
+            "text": "75日線の傾き（20日で+1.5%）",
+            "pts": 7.6,
             "max": 15
           },
           {
@@ -100,13 +94,13 @@
             "max": 20
           },
           {
-            "text": "半年の値上がり率 +25.1%",
-            "pts": 16.7,
+            "text": "半年の値上がり率 +26.7%",
+            "pts": 17.8,
             "max": 20
           },
           {
             "text": "値動きの荒さ（年率換算 21%）",
-            "pts": 19.3,
+            "pts": 19.5,
             "max": 20
           }
         ],
@@ -121,19 +115,19 @@
       }
     },
     "JP:8058": {
-      "price": 5055.0,
-      "prevClose": 5107.0,
-      "changePct": -1.02,
+      "price": 5016.0,
+      "prevClose": 5055.0,
+      "changePct": -0.77,
       "currency": "JPY",
-      "ma_short": 5135.08,
-      "ma_long": 4985.19,
+      "ma_short": 5137.68,
+      "ma_long": 4984.61,
       "high52": 5882.0,
-      "low52": 3512.0,
-      "asOf": "2026-12-24T06:30:00+00:00",
+      "low52": 3523.0,
+      "asOf": "2026-12-25T01:18:04+00:00",
       "name": "三菱商事",
       "yuutaiWarning": false,
       "analysis": {
-        "score": 62,
+        "score": 59,
         "rating": "watch",
         "reasons": [
           {
@@ -142,23 +136,23 @@
             "max": 25
           },
           {
-            "text": "75日線の傾き（20日で+2.2%）",
-            "pts": 10.9,
+            "text": "75日線の傾き（20日で+2.0%）",
+            "pts": 10.1,
             "max": 15
           },
           {
-            "text": "52週高値の86%の位置",
-            "pts": 10.6,
+            "text": "52週高値の85%の位置",
+            "pts": 10.2,
             "max": 20
           },
           {
-            "text": "半年の値上がり率 +11.3%",
-            "pts": 7.6,
+            "text": "半年の値上がり率 +8.8%",
+            "pts": 5.9,
             "max": 20
           },
           {
-            "text": "値動きの荒さ（年率換算 35%）",
-            "pts": 12.4,
+            "text": "値動きの荒さ（年率換算 34%）",
+            "pts": 12.9,
             "max": 20
           }
         ],
@@ -184,39 +178,39 @@
       }
     },
     "US:AAPL": {
-      "price": 342.965,
-      "prevClose": 342.42999267578125,
-      "changePct": 0.16,
+      "price": 345.67,
+      "prevClose": 341.5400085449219,
+      "changePct": 1.21,
       "currency": "USD",
-      "ma_short": 344.64,
-      "ma_long": 342.31,
+      "ma_short": 345.02,
+      "ma_long": 341.95,
       "high52": 358.54,
       "low52": 246.63,
-      "asOf": "2026-12-24T14:38:25+00:00",
+      "asOf": "2026-12-24T18:00:01+00:00",
       "name": "Apple",
       "yuutaiWarning": false,
       "analysis": {
-        "score": 82,
+        "score": 91,
         "rating": "candidate",
         "reasons": [
           {
-            "text": "株価と25日線・75日線の並び（株価<25日線、25日線>75日線）",
-            "pts": 20.0,
+            "text": "株価と25日線・75日線の並び（株価>25日線、25日線>75日線）",
+            "pts": 25.0,
             "max": 25
           },
           {
-            "text": "75日線の傾き（20日で+2.3%）",
-            "pts": 11.6,
+            "text": "75日線の傾き（20日で+2.4%）",
+            "pts": 12.1,
             "max": 15
           },
           {
             "text": "52週高値の96%の位置",
-            "pts": 17.1,
+            "pts": 17.6,
             "max": 20
           },
           {
-            "text": "半年の値上がり率 +20.9%",
-            "pts": 13.9,
+            "text": "半年の値上がり率 +25.6%",
+            "pts": 17.1,
             "max": 20
           },
           {
@@ -236,19 +230,19 @@
       }
     },
     "US:MSFT": {
-      "price": 463.848,
-      "prevClose": 460.2099914550781,
-      "changePct": 0.79,
+      "price": 466.63,
+      "prevClose": 458.9100036621094,
+      "changePct": 1.68,
       "currency": "USD",
-      "ma_short": 463.65,
-      "ma_long": 501.18,
+      "ma_short": 465.43,
+      "ma_long": 501.55,
       "high52": 555.8,
       "low52": 352.83,
-      "asOf": "2026-12-24T14:38:28+00:00",
+      "asOf": "2026-12-24T18:00:01+00:00",
       "name": "Microsoft",
       "yuutaiWarning": false,
       "analysis": {
-        "score": 44,
+        "score": 48,
         "rating": "watch",
         "reasons": [
           {
@@ -257,18 +251,18 @@
             "max": 25
           },
           {
-            "text": "75日線の傾き（20日で-2.0%）",
+            "text": "75日線の傾き（20日で-1.9%）",
             "pts": 0.0,
             "max": 15
           },
           {
-            "text": "52週高値の83%の位置",
-            "pts": 9.0,
+            "text": "52週高値の84%の位置",
+            "pts": 9.3,
             "max": 20
           },
           {
-            "text": "半年の値上がり率 +24.4%",
-            "pts": 16.2,
+            "text": "半年の値上がり率 +32.3%",
+            "pts": 20.0,
             "max": 20
           },
           {
@@ -290,19 +284,19 @@
       }
     },
     "US:KO": {
-      "price": 93.77,
-      "prevClose": 93.58999633789062,
-      "changePct": 0.19,
+      "price": 94.07,
+      "prevClose": 93.27999877929688,
+      "changePct": 0.85,
       "currency": "USD",
-      "ma_short": 95.0,
-      "ma_long": 92.64,
+      "ma_short": 95.17,
+      "ma_long": 92.56,
       "high52": 99.48,
       "low52": 67.54,
-      "asOf": "2026-12-24T14:38:30+00:00",
+      "asOf": "2026-12-24T18:00:02+00:00",
       "name": "コカ・コーラ",
       "yuutaiWarning": false,
       "analysis": {
-        "score": 73,
+        "score": 76,
         "rating": "candidate",
         "reasons": [
           {
@@ -311,18 +305,18 @@
             "max": 25
           },
           {
-            "text": "75日線の傾き（20日で+1.6%）",
-            "pts": 8.1,
+            "text": "75日線の傾き（20日で+1.7%）",
+            "pts": 8.5,
             "max": 15
           },
           {
-            "text": "52週高値の94%の位置",
-            "pts": 16.2,
+            "text": "52週高値の95%の位置",
+            "pts": 16.4,
             "max": 20
           },
           {
-            "text": "半年の値上がり率 +13.5%",
-            "pts": 9.0,
+            "text": "半年の値上がり率 +17.0%",
+            "pts": 11.3,
             "max": 20
           },
           {
@@ -348,15 +342,15 @@
       }
     },
     "JP:3548": {
-      "price": 504.0,
-      "prevClose": 502.0,
-      "changePct": 0.4,
+      "price": 511.0,
+      "prevClose": 504.0,
+      "changePct": 1.39,
       "currency": "JPY",
-      "ma_short": 456.36,
-      "ma_long": 556.4,
+      "ma_short": 458.32,
+      "ma_long": 553.87,
       "high52": 814.0,
       "low52": 428.0,
-      "asOf": "2026-12-24T06:30:00+00:00",
+      "asOf": "2026-12-25T01:18:08+00:00",
       "name": "バロックジャパンリミテッド",
       "yuutaiWarning": false,
       "analysis": {
@@ -369,23 +363,23 @@
             "max": 25
           },
           {
-            "text": "75日線の傾き（20日で-11.4%）",
+            "text": "75日線の傾き（20日で-11.3%）",
             "pts": 0.0,
             "max": 15
           },
           {
-            "text": "52週高値の62%の位置",
+            "text": "52週高値の63%の位置",
             "pts": 0.0,
             "max": 20
           },
           {
-            "text": "半年の値上がり率 -30.9%",
+            "text": "半年の値上がり率 -29.5%",
             "pts": 0.0,
             "max": 20
           },
           {
             "text": "値動きの荒さ（年率換算 37%）",
-            "pts": 11.5,
+            "pts": 11.4,
             "max": 20
           }
         ],
@@ -413,15 +407,15 @@
       }
     },
     "JP:8267": {
-      "price": 1149.5,
-      "prevClose": 1143.5,
-      "changePct": 0.52,
+      "price": 1156.5,
+      "prevClose": 1149.5,
+      "changePct": 0.61,
       "currency": "JPY",
-      "ma_short": 1163.42,
-      "ma_long": 1224.97,
+      "ma_short": 1159.74,
+      "ma_long": 1221.85,
       "high52": 2494.5,
       "low52": 1101.0,
-      "asOf": "2026-12-24T06:30:00+00:00",
+      "asOf": "2026-12-25T01:18:13+00:00",
       "name": "イオン",
       "yuutaiWarning": false,
       "analysis": {
@@ -434,7 +428,7 @@
             "max": 25
           },
           {
-            "text": "75日線の傾き（20日で-4.6%）",
+            "text": "75日線の傾き（20日で-4.7%）",
             "pts": 0.0,
             "max": 15
           },
@@ -444,7 +438,7 @@
             "max": 20
           },
           {
-            "text": "半年の値上がり率 -12.6%",
+            "text": "半年の値上がり率 -11.3%",
             "pts": 0.0,
             "max": 20
           },
@@ -464,8 +458,8 @@
         "warnings": [
           {
             "keyword": "事故",
-            "title": "【イオンモール熊本の爆発事故】地震の揺れを感知するガス遮断弁が作動しなかった可能性（ＫＫＴ熊本県民テレビ） - Yahoo!ニュース",
-            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QdXpkZkdpNjBKRVFrTmxJaEQ2TjZnT3ZZQUlTQkVSdE80czJwZ0Z2LVlqakw5T1EyNzFaTWhwdjMwSEJhbXJlUnhudDJGZGt3aTZxQXRvZ0pyVENiaXMxN1FJcTQtd2tqc1MzbXAyaG54VjJ4VEpUZmEzZHBPZlk?oc=5"
+            "title": "イオンモール熊本爆発事故 イオンが明らかにした再発防止策とは？（2026年12月24日掲載）｜KKT NEWS NNN - 日テレNEWS NNN",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwNGhRSDhNN1hfZkNmNURnRWtxWmNkU3NZRTV3enNrSzBWaTJEUU5tY3R5Nnd3NkRPNDBnRVFITHFPMWpOQXM2eGwxWWxTRXRMSXBaLUxuWi02bHo1NFB2cUhyVWU4OGdBQmo2U0lSTmpwdkpGZkJPY1htRDRNWU0?oc=5"
           }
         ],
         "positives": [],
@@ -473,15 +467,15 @@
       }
     },
     "JP:9119": {
-      "price": 1658.0,
-      "prevClose": 1668.0,
-      "changePct": -0.6,
+      "price": 1643.0,
+      "prevClose": 1658.0,
+      "changePct": -0.9,
       "currency": "JPY",
-      "ma_short": 1590.84,
-      "ma_long": 1641.05,
+      "ma_short": 1593.52,
+      "ma_long": 1639.72,
       "high52": 1909.0,
       "low52": 1386.0,
-      "asOf": "2026-12-24T06:30:00+00:00",
+      "asOf": "2026-12-25T01:15:45+00:00",
       "name": "飯野海運",
       "yuutaiWarning": false,
       "analysis": {
@@ -494,23 +488,23 @@
             "max": 25
           },
           {
-            "text": "75日線の傾き（20日で-1.1%）",
+            "text": "75日線の傾き（20日で-1.2%）",
             "pts": 0.0,
             "max": 15
           },
           {
-            "text": "52週高値の87%の位置",
-            "pts": 11.2,
+            "text": "52週高値の86%の位置",
+            "pts": 10.7,
             "max": 20
           },
           {
-            "text": "半年の値上がり率 +17.9%",
-            "pts": 11.9,
+            "text": "半年の値上がり率 +18.5%",
+            "pts": 12.4,
             "max": 20
           },
           {
-            "text": "値動きの荒さ（年率換算 25%）",
-            "pts": 17.5,
+            "text": "値動きの荒さ（年率換算 24%）",
+            "pts": 17.8,
             "max": 20
           }
         ],
@@ -524,6 +518,11 @@
             "keyword": "事故",
             "title": "飯野海運／イイノマリンサービスと運航船の火災事故想定し対応訓練 - 物流ニュースのLNEWS",
             "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CU2F4azZodHdJWlB3MHV1Ylh5bnFCOEREa2NSS09VeGZpMnpzV2FSRkN0ZHZzVGI2dDA4MFRnYmFmM0x0WVBPQmU5M3k4RklCaXB2Qg?oc=5"
+          },
+          {
+            "keyword": "火災",
+            "title": "飯野海運、ばら積み船の火災想定し連携体制確認 - LOGISTICS TODAY",
+            "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5MNEFvb1hXZFRvQnRDYlpNV2pKVC14LVUwY2wzdW5fOGY3RTVia2h6UnIxSGdQQ3hrZ2ttc2RjQXN6cENJcjF3bElB?oc=5"
           }
         ],
         "positives": [],
@@ -531,15 +530,15 @@
       }
     },
     "JP:9769": {
-      "price": 2424.0,
-      "prevClose": 2429.0,
-      "changePct": -0.21,
+      "price": 2448.0,
+      "prevClose": 2424.0,
+      "changePct": 0.99,
       "currency": "JPY",
-      "ma_short": 2366.04,
-      "ma_long": 2455.64,
+      "ma_short": 2370.52,
+      "ma_long": 2453.85,
       "high52": 2776.0,
       "low52": 2273.0,
-      "asOf": "2026-12-24T06:30:00+00:00",
+      "asOf": "2026-12-25T01:14:23+00:00",
       "name": "学究社",
       "yuutaiWarning": false,
       "analysis": {
@@ -557,17 +556,17 @@
             "max": 15
           },
           {
-            "text": "52週高値の87%の位置",
-            "pts": 11.5,
+            "text": "52週高値の88%の位置",
+            "pts": 12.1,
             "max": 20
           },
           {
-            "text": "半年の値上がり率 -4.8%",
+            "text": "半年の値上がり率 -3.3%",
             "pts": 0.0,
             "max": 20
           },
           {
-            "text": "値動きの荒さ（年率換算 20%）",
+            "text": "値動きの荒さ（年率換算 19%）",
             "pts": 20.0,
             "max": 20
           }
