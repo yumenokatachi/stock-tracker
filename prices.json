@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-25T01:33:04.014924+00:00",
+  "updated": "2026-12-25T14:31:01.090272+00:00",
   "fx": {
-    "USDJPY": 161.916
+    "USDJPY": 161.8
   },
   "prices": {
     "JP:7203": {
-      "price": 3559.0,
+      "price": 3540.0,
       "prevClose": 3551.0,
-      "changePct": 0.23,
+      "changePct": -0.31,
       "currency": "JPY",
-      "ma_short": 3419.36,
-      "ma_long": 3207.47,
+      "ma_short": 3418.6,
+      "ma_long": 3207.22,
       "high52": 3944.0,
       "low52": 2686.0,
-      "asOf": "2026-12-25T01:18:02+00:00",
+      "asOf": "2026-12-25T06:30:00+00:00",
       "name": "トヨタ自動車",
       "yuutaiWarning": false,
       "analysis": {
-        "score": 82,
+        "score": 81,
         "rating": "candidate",
         "reasons": [
           {
@@ -32,12 +32,12 @@
           },
           {
             "text": "52週高値の90%の位置",
-            "pts": 13.5,
+            "pts": 13.2,
             "max": 20
           },
           {
-            "text": "半年の値上がり率 +29.8%",
-            "pts": 19.9,
+            "text": "半年の値上がり率 +29.1%",
+            "pts": 19.4,
             "max": 20
           },
           {
@@ -51,27 +51,33 @@
       "news": {
         "checked": true,
         "count": 8,
-        "warnings": [],
+        "warnings": [
+          {
+            "keyword": "赤字",
+            "title": "米GMに｢珍品｣と一蹴されたのに､今やトヨタの屋台骨に…赤字覚悟で｢初代プリウス｣を世に出した技術者の執念 - PRESIDENT Online（プレジデントオンライン）",
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE91LWkyWEhwcF9zMTNka29MU3lDcnlRVElrVGNidnl2em42dHVtM2JsRFlQZ2pNOU9sWnRJOUlNd1UyVG1PbVNSeFQ1Z2ZaSGVUSW54TXBKX0Y?oc=5"
+          }
+        ],
         "positives": [
           {
             "keyword": "提携",
-            "title": "日産 ホンダから資本提携の打診受ける トヨタも提携打診 | NHKニュース | 自動車、企業・経営 - NHKニュース",
-            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1fT1d3Z3lRckNGR2tSdlM1c21aZUxxTm1qWVp4YjI1WnNYYURSOVpmeVBPc19oZ2ZqZ2wza3M0TWlFYnY1d2tqbEx0TE1reXhmV01zT09MdjY3aEJOOExV?oc=5"
+            "title": "なぜ？トヨタが日産に“提携打診” ホンダの動向は（テレビ朝日系（ANN）） - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yZ0ptR0hfWUd1emwxSU1fbnFkODZmdUNXSjJPazF2Uk1SRl9XbklSd3pKWTYzelB1bkd6OUI4VEUwZkRoUGwwM3dNMzB4NGMzYnFjRk9aaFhmVUx0MTBYU3MwWlBVaDcwUWExaGY4OE1pVkJRdHU3bzN6WWxvWWc?oc=5"
           }
         ],
-        "riskFlag": false
+        "riskFlag": true
       }
     },
     "JP:9432": {
-      "price": 182.4,
+      "price": 182.5,
       "prevClose": 180.60000610351562,
-      "changePct": 1.0,
+      "changePct": 1.05,
       "currency": "JPY",
-      "ma_short": 173.46,
+      "ma_short": 173.47,
       "ma_long": 172.55,
-      "high52": 182.4,
+      "high52": 182.5,
       "low52": 142.8,
-      "asOf": "2026-12-25T01:18:05+00:00",
+      "asOf": "2026-12-25T06:30:00+00:00",
       "name": "NTT",
       "yuutaiWarning": false,
       "analysis": {
@@ -115,19 +121,19 @@
       }
     },
     "JP:8058": {
-      "price": 5016.0,
+      "price": 5050.0,
       "prevClose": 5055.0,
-      "changePct": -0.77,
+      "changePct": -0.1,
       "currency": "JPY",
-      "ma_short": 5137.68,
-      "ma_long": 4984.61,
+      "ma_short": 5139.04,
+      "ma_long": 4985.07,
       "high52": 5882.0,
       "low52": 3523.0,
-      "asOf": "2026-12-25T01:18:04+00:00",
+      "asOf": "2026-12-25T06:30:00+00:00",
       "name": "三菱商事",
       "yuutaiWarning": false,
       "analysis": {
-        "score": 59,
+        "score": 60,
         "rating": "watch",
         "reasons": [
           {
@@ -137,17 +143,17 @@
           },
           {
             "text": "75日線の傾き（20日で+2.0%）",
-            "pts": 10.1,
+            "pts": 10.2,
             "max": 15
           },
           {
-            "text": "52週高値の85%の位置",
-            "pts": 10.2,
+            "text": "52週高値の86%の位置",
+            "pts": 10.6,
             "max": 20
           },
           {
-            "text": "半年の値上がり率 +8.8%",
-            "pts": 5.9,
+            "text": "半年の値上がり率 +9.6%",
+            "pts": 6.4,
             "max": 20
           },
           {
@@ -161,36 +167,25 @@
       "news": {
         "checked": true,
         "count": 8,
-        "warnings": [
-          {
-            "keyword": "撤退",
-            "title": "秋田県沖の洋上風力、三菱商事撤退による再公募 「時期や条件見極める」と経産省 - 47NEWS",
-            "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE92UEZfUkE2T1RIUFhocHNXam1hOVJvWnlaT2dGR2dra3NaZEJXTEMzZHNuMkVWdWRYUDhNNHRDQk0zTEExbXFHMXB1NA?oc=5"
-          },
-          {
-            "keyword": "撤退",
-            "title": "三菱商事連合が撤退の秋田沖 丸紅｢風車稼働､想定以上｣ - 日経GX - 日本経済新聞",
-            "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBJTmNsa1BrWUU4aWVpS1ZaQ3lTb3lFLU1TbS12alVObWU3bkdWcTFoMEVGeXRSeEVwcEFVOTlVMThLMGdDOWw3eHNWMTg3ZGRqazh4Zll6cjhPWC1mY2hfUUszaXhuckVLajV0Qml4RE9SMzF2ay1B?oc=5"
-          }
-        ],
+        "warnings": [],
         "positives": [],
-        "riskFlag": true
+        "riskFlag": false
       }
     },
     "US:AAPL": {
       "price": 345.67,
-      "prevClose": 341.5400085449219,
-      "changePct": 1.21,
+      "prevClose": 342.42999267578125,
+      "changePct": 0.95,
       "currency": "USD",
-      "ma_short": 345.02,
-      "ma_long": 341.95,
+      "ma_short": 344.75,
+      "ma_long": 342.35,
       "high52": 358.54,
       "low52": 246.63,
       "asOf": "2026-12-24T18:00:01+00:00",
       "name": "Apple",
       "yuutaiWarning": false,
       "analysis": {
-        "score": 91,
+        "score": 88,
         "rating": "candidate",
         "reasons": [
           {
@@ -199,8 +194,8 @@
             "max": 25
           },
           {
-            "text": "75日線の傾き（20日で+2.4%）",
-            "pts": 12.1,
+            "text": "75日線の傾き（20日で+2.3%）",
+            "pts": 11.7,
             "max": 15
           },
           {
@@ -209,8 +204,8 @@
             "max": 20
           },
           {
-            "text": "半年の値上がり率 +25.6%",
-            "pts": 17.1,
+            "text": "半年の値上がり率 +21.8%",
+            "pts": 14.5,
             "max": 20
           },
           {
@@ -224,25 +219,31 @@
       "news": {
         "checked": true,
         "count": 8,
-        "warnings": [],
+        "warnings": [
+          {
+            "keyword": "賠償",
+            "title": "桁違いにもほどがある。Appleの特許侵害をめぐる賠償金、まさかの金額に - Gizmodo",
+            "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcXpzLVFQZHdabldnNThqUzJNTXNiTmJfaV90cEdNWW83dlVxc2JuODljSnptSDkySElkVXg3aGQtRHlHNUNCUEkyYWRKbEFVVURiaE1vakNockYtajloRGhtNEloZmw1eEtybmdxbzFWWHdQYmxiSmpEWmc5Y0VMX2xMTGU?oc=5"
+          }
+        ],
         "positives": [],
-        "riskFlag": false
+        "riskFlag": true
       }
     },
     "US:MSFT": {
       "price": 466.63,
-      "prevClose": 458.9100036621094,
-      "changePct": 1.68,
+      "prevClose": 460.2099914550781,
+      "changePct": 1.4,
       "currency": "USD",
-      "ma_short": 465.43,
-      "ma_long": 501.55,
+      "ma_short": 463.76,
+      "ma_long": 501.21,
       "high52": 555.8,
       "low52": 352.83,
       "asOf": "2026-12-24T18:00:01+00:00",
       "name": "Microsoft",
       "yuutaiWarning": false,
       "analysis": {
-        "score": 48,
+        "score": 45,
         "rating": "watch",
         "reasons": [
           {
@@ -251,7 +252,7 @@
             "max": 25
           },
           {
-            "text": "75日線の傾き（20日で-1.9%）",
+            "text": "75日線の傾き（20日で-2.0%）",
             "pts": 0.0,
             "max": 15
           },
@@ -261,8 +262,8 @@
             "max": 20
           },
           {
-            "text": "半年の値上がり率 +32.3%",
-            "pts": 20.0,
+            "text": "半年の値上がり率 +25.1%",
+            "pts": 16.7,
             "max": 20
           },
           {
@@ -285,18 +286,18 @@
     },
     "US:KO": {
       "price": 94.07,
-      "prevClose": 93.27999877929688,
-      "changePct": 0.85,
+      "prevClose": 93.58999633789062,
+      "changePct": 0.51,
       "currency": "USD",
-      "ma_short": 95.17,
-      "ma_long": 92.56,
+      "ma_short": 95.01,
+      "ma_long": 92.65,
       "high52": 99.48,
       "low52": 67.54,
       "asOf": "2026-12-24T18:00:02+00:00",
       "name": "コカ・コーラ",
       "yuutaiWarning": false,
       "analysis": {
-        "score": 76,
+        "score": 74,
         "rating": "candidate",
         "reasons": [
           {
@@ -305,8 +306,8 @@
             "max": 25
           },
           {
-            "text": "75日線の傾き（20日で+1.7%）",
-            "pts": 8.5,
+            "text": "75日線の傾き（20日で+1.6%）",
+            "pts": 8.1,
             "max": 15
           },
           {
@@ -315,8 +316,8 @@
             "max": 20
           },
           {
-            "text": "半年の値上がり率 +17.0%",
-            "pts": 11.3,
+            "text": "半年の値上がり率 +13.8%",
+            "pts": 9.2,
             "max": 20
           },
           {
@@ -328,33 +329,24 @@
         "warnings": []
       },
       "news": {
-        "checked": true,
-        "count": 8,
-        "warnings": [],
-        "positives": [
-          {
-            "keyword": "提携",
-            "title": "コカ・コーラ、映画館大手リーガルと提携 ペプシコに新たな打撃 - Reuters",
-            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNY1k1QjktYldTQnZ3QVlLSEVwcHEtNlpiczlxU3luUnI2NlFYc3B3N3h0S28xSlJxM1Z1NXRwcndQOGJ4T21RVmNyV210U0NDVlFCYUNZS2RtZXdLVlhIb2hkSGh3UXZIX285RjltODJpTGp1RWVKeG1GWHdudVpGa2JhVGtQUVRpYmNUSS13Rnpadw?oc=5"
-          }
-        ],
-        "riskFlag": false
+        "checked": false,
+        "error": "HTTP Error 429: Too Many Requests"
       }
     },
     "JP:3548": {
-      "price": 511.0,
+      "price": 507.0,
       "prevClose": 504.0,
-      "changePct": 1.39,
+      "changePct": 0.6,
       "currency": "JPY",
-      "ma_short": 458.32,
-      "ma_long": 553.87,
+      "ma_short": 458.16,
+      "ma_long": 553.81,
       "high52": 814.0,
       "low52": 428.0,
-      "asOf": "2026-12-25T01:18:08+00:00",
+      "asOf": "2026-12-25T06:30:00+00:00",
       "name": "バロックジャパンリミテッド",
       "yuutaiWarning": false,
       "analysis": {
-        "score": 16,
+        "score": 17,
         "rating": "caution",
         "reasons": [
           {
@@ -368,18 +360,18 @@
             "max": 15
           },
           {
-            "text": "52週高値の63%の位置",
+            "text": "52週高値の62%の位置",
             "pts": 0.0,
             "max": 20
           },
           {
-            "text": "半年の値上がり率 -29.5%",
+            "text": "半年の値上がり率 -30.1%",
             "pts": 0.0,
             "max": 20
           },
           {
             "text": "値動きの荒さ（年率換算 37%）",
-            "pts": 11.4,
+            "pts": 11.5,
             "max": 20
           }
         ],
@@ -388,34 +380,20 @@
         ]
       },
       "news": {
-        "checked": true,
-        "count": 8,
-        "warnings": [
-          {
-            "keyword": "下方修正",
-            "title": "バロックジャパンリミテッド、27年2月期予想を大幅下方修正 上期は最終赤字に転落 - Fashionsnap.com",
-            "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdzQwUklEd18wX29RTG1mQ2pLVVhMTUpoOXJEbDlCOGcyRmt0cFBKM2FfNWV1ZUFsMHdjelJYSEkzMzNNUHFCaHZ0Vlp6Mlp5emNmSHhRQk4tNXV0eHY0T0xuck05VjRlTXctdXBFUVBVOGxwbTgxZVdjZ281aWdfWTNn?oc=5"
-          },
-          {
-            "keyword": "下方修正",
-            "title": "バロックジャパン、27年2月期中間は9億円の営業赤字 「アズール」の苦戦響き、通期予想も下方修正 - WWDJAPAN",
-            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE54Wmd3ZnZObHB3b094QlFBRmxnX0psOHhGbUtBQ1JiTVpqNVpvbWRZczNEVWJlanpxM2Z6VzBoSi13Z0s4UDVUek9LbXF2VkE5TGJF?oc=5"
-          }
-        ],
-        "positives": [],
-        "riskFlag": true
+        "checked": false,
+        "error": "HTTP Error 429: Too Many Requests"
       }
     },
     "JP:8267": {
-      "price": 1156.5,
+      "price": 1154.5,
       "prevClose": 1149.5,
-      "changePct": 0.61,
+      "changePct": 0.43,
       "currency": "JPY",
-      "ma_short": 1159.74,
-      "ma_long": 1221.85,
+      "ma_short": 1159.66,
+      "ma_long": 1221.82,
       "high52": 2494.5,
       "low52": 1101.0,
-      "asOf": "2026-12-25T01:18:13+00:00",
+      "asOf": "2026-12-25T06:30:00+00:00",
       "name": "イオン",
       "yuutaiWarning": false,
       "analysis": {
@@ -438,7 +416,7 @@
             "max": 20
           },
           {
-            "text": "半年の値上がり率 -11.3%",
+            "text": "半年の値上がり率 -11.5%",
             "pts": 0.0,
             "max": 20
           },
@@ -458,8 +436,8 @@
         "warnings": [
           {
             "keyword": "事故",
-            "title": "イオンモール熊本爆発事故 イオンが明らかにした再発防止策とは？（2026年12月24日掲載）｜KKT NEWS NNN - 日テレNEWS NNN",
-            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwNGhRSDhNN1hfZkNmNURnRWtxWmNkU3NZRTV3enNrSzBWaTJEUU5tY3R5Nnd3NkRPNDBnRVFITHFPMWpOQXM2eGwxWWxTRXRMSXBaLUxuWi02bHo1NFB2cUhyVWU4OGdBQmo2U0lSTmpwdkpGZkJPY1htRDRNWU0?oc=5"
+            "title": "イオン／「イオンモール熊本」の爆発事故受け全国4278店舗でガス設備点検 - 流通ニュース",
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB6M05YZ2c5b3c4dFJTeGZDZF9RUWI1UWpxa2ViM0ludWUwYWxDZ1M4ZHpKVDdoRlFsX1RPY1dVQlhCb0FsdmVhRkVrTEJBYWFBVnBObkZtem8?oc=5"
           }
         ],
         "positives": [],
@@ -467,15 +445,15 @@
       }
     },
     "JP:9119": {
-      "price": 1643.0,
+      "price": 1647.0,
       "prevClose": 1658.0,
-      "changePct": -0.9,
+      "changePct": -0.66,
       "currency": "JPY",
-      "ma_short": 1593.52,
-      "ma_long": 1639.72,
+      "ma_short": 1593.68,
+      "ma_long": 1639.77,
       "high52": 1909.0,
       "low52": 1386.0,
-      "asOf": "2026-12-25T01:15:45+00:00",
+      "asOf": "2026-12-25T06:30:00+00:00",
       "name": "飯野海運",
       "yuutaiWarning": false,
       "analysis": {
@@ -494,12 +472,12 @@
           },
           {
             "text": "52週高値の86%の位置",
-            "pts": 10.7,
+            "pts": 10.9,
             "max": 20
           },
           {
-            "text": "半年の値上がり率 +18.5%",
-            "pts": 12.4,
+            "text": "半年の値上がり率 +18.8%",
+            "pts": 12.6,
             "max": 20
           },
           {
@@ -511,34 +489,20 @@
         "warnings": []
       },
       "news": {
-        "checked": true,
-        "count": 8,
-        "warnings": [
-          {
-            "keyword": "事故",
-            "title": "飯野海運／イイノマリンサービスと運航船の火災事故想定し対応訓練 - 物流ニュースのLNEWS",
-            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CU2F4azZodHdJWlB3MHV1Ylh5bnFCOEREa2NSS09VeGZpMnpzV2FSRkN0ZHZzVGI2dDA4MFRnYmFmM0x0WVBPQmU5M3k4RklCaXB2Qg?oc=5"
-          },
-          {
-            "keyword": "火災",
-            "title": "飯野海運、ばら積み船の火災想定し連携体制確認 - LOGISTICS TODAY",
-            "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5MNEFvb1hXZFRvQnRDYlpNV2pKVC14LVUwY2wzdW5fOGY3RTVia2h6UnIxSGdQQ3hrZ2ttc2RjQXN6cENJcjF3bElB?oc=5"
-          }
-        ],
-        "positives": [],
-        "riskFlag": true
+        "checked": false,
+        "error": "HTTP Error 429: Too Many Requests"
       }
     },
     "JP:9769": {
-      "price": 2448.0,
+      "price": 2450.0,
       "prevClose": 2424.0,
-      "changePct": 0.99,
+      "changePct": 1.07,
       "currency": "JPY",
-      "ma_short": 2370.52,
-      "ma_long": 2453.85,
+      "ma_short": 2370.6,
+      "ma_long": 2453.88,
       "high52": 2776.0,
       "low52": 2273.0,
-      "asOf": "2026-12-25T01:14:23+00:00",
+      "asOf": "2026-12-25T06:30:00+00:00",
       "name": "学究社",
       "yuutaiWarning": false,
       "analysis": {
@@ -557,11 +521,11 @@
           },
           {
             "text": "52週高値の88%の位置",
-            "pts": 12.1,
+            "pts": 12.2,
             "max": 20
           },
           {
-            "text": "半年の値上がり率 -3.3%",
+            "text": "半年の値上がり率 -3.2%",
             "pts": 0.0,
             "max": 20
           },
