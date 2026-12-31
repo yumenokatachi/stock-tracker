@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-31T01:50:13.192394+00:00",
+  "updated": "2026-12-31T15:03:35.044150+00:00",
   "fx": {
-    "USDJPY": 162.308
+    "USDJPY": 162.748
   },
   "prices": {
     "JP:7203": {
@@ -163,28 +163,28 @@
             "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZGhFRFVnN2VHM3BTd3lYbV9ORWluV1NEMkpoNjllSnd6T2NvZUo1ckFWR2VJR0NoOGFYVWh1N0V6aWREUC1oeVYtNFJRb2ZyTl9Tc0tIeVZnYlRhLWt6WHFhUU83b2tLOGhCaTAzTTg1MlEyb0JZb3JPbjNlc0hFeVZZWkhhdw?oc=5"
           },
           {
-            "keyword": "提携",
-            "title": "三菱商事は、住宅購入者と提携し、2030年と2031年までに住宅購入に伴う経済的負担を軽減することを目指します。 - Vietnam.vn",
-            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVlBvTU5DX21vUDVRZ2I3SXR5cmpsNENqOHZJaHotNjBJR2QwWWphSERYSk41Tkx1ZGwxUlhxRmI3cXVRUGUzRGJ3U01Yc0VueTdoSEZqX0RuYnJUSUlyV25KbWdMTFphYXlhRlYyYzBTdTBGVnBzYWRRTGdVd3drZVNjSTY4N3JGTF95cm4yT2M5cVdQY0RLdFQ1MXhvM25VaThBLVBJVDJGYVQ0V05UQlo5dUd4Y0ZMOTJGaA?oc=5"
+            "keyword": "自社株買い",
+            "title": "三菱商事株が1週間で1割安、1兆円の自社株買いで株主のメリットは？ - 財経新聞",
+            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9kWTVYTjNYaHI5LU1XTFc2QXNRQzVnTnJiajdFX2FVY0UyR3RGaTlUeXMwZV9NRllCVG5kam05ZlZJckhyVG92ODRVb2djX0phM1daOEQwdmxLUmh1MkdhQVFia9IBaEFVX3lxTE0tbmlBR3JvTndWMFlSSFY1aTJlMmpwUHVaSGhVdGxTQ1hEVFB0dTVEX0RkSU92WEJNdFZoSHlOVmRSSGxTc3o4b0NGUUNXOElmeThvTDBPS09CNHVGS3hUYUd5Y0VxMElG?oc=5"
           }
         ],
         "riskFlag": false
       }
     },
     "US:AAPL": {
-      "price": 339.98,
-      "prevClose": 343.760009765625,
-      "changePct": -1.1,
+      "price": 338.83,
+      "prevClose": 339.9800109863281,
+      "changePct": -0.34,
       "currency": "USD",
-      "ma_short": 344.57,
-      "ma_long": 342.73,
+      "ma_short": 343.59,
+      "ma_long": 342.92,
       "high52": 358.54,
       "low52": 246.63,
-      "asOf": "2026-12-30T21:00:01+00:00",
+      "asOf": "2026-12-31T15:03:41+00:00",
       "name": "Apple",
       "yuutaiWarning": false,
       "analysis": {
-        "score": 68,
+        "score": 61,
         "rating": "watch",
         "reasons": [
           {
@@ -193,23 +193,23 @@
             "max": 25
           },
           {
-            "text": "75日線の傾き（20日で+2.0%）",
-            "pts": 10.1,
+            "text": "75日線の傾き（20日で+1.7%）",
+            "pts": 8.6,
             "max": 15
           },
           {
             "text": "52週高値の95%の位置",
-            "pts": 16.5,
+            "pts": 16.3,
             "max": 20
           },
           {
-            "text": "半年の値上がり率 +17.5%",
-            "pts": 11.7,
+            "text": "半年の値上がり率 +9.8%",
+            "pts": 6.5,
             "max": 20
           },
           {
-            "text": "値動きの荒さ（年率換算 21%）",
-            "pts": 19.3,
+            "text": "値動きの荒さ（年率換算 22%）",
+            "pts": 19.2,
             "max": 20
           }
         ],
@@ -226,20 +226,20 @@
       }
     },
     "US:MSFT": {
-      "price": 462.17,
-      "prevClose": 463.7300109863281,
-      "changePct": -0.34,
+      "price": 459.57,
+      "prevClose": 462.1700134277344,
+      "changePct": -0.56,
       "currency": "USD",
-      "ma_short": 461.47,
-      "ma_long": 500.38,
+      "ma_short": 458.79,
+      "ma_long": 499.3,
       "high52": 555.8,
       "low52": 352.83,
-      "asOf": "2026-12-30T21:00:01+00:00",
+      "asOf": "2026-12-31T15:03:44+00:00",
       "name": "Microsoft",
       "yuutaiWarning": false,
       "analysis": {
-        "score": 43,
-        "rating": "watch",
+        "score": 39,
+        "rating": "caution",
         "reasons": [
           {
             "text": "株価と25日線・75日線の並び（株価>25日線、25日線<75日線）",
@@ -247,23 +247,23 @@
             "max": 25
           },
           {
-            "text": "75日線の傾き（20日で-2.1%）",
+            "text": "75日線の傾き（20日で-2.3%）",
             "pts": 0.0,
             "max": 15
           },
           {
             "text": "52週高値の83%の位置",
-            "pts": 8.8,
+            "pts": 8.5,
             "max": 20
           },
           {
-            "text": "半年の値上がり率 +23.9%",
-            "pts": 15.9,
+            "text": "半年の値上がり率 +17.7%",
+            "pts": 11.8,
             "max": 20
           },
           {
             "text": "値動きの荒さ（年率換算 33%）",
-            "pts": 13.6,
+            "pts": 13.7,
             "max": 20
           }
         ],
@@ -280,19 +280,19 @@
       }
     },
     "US:KO": {
-      "price": 94.11,
-      "prevClose": 94.86000061035156,
-      "changePct": -0.79,
+      "price": 93.815,
+      "prevClose": 94.11000061035156,
+      "changePct": -0.31,
       "currency": "USD",
-      "ma_short": 94.87,
-      "ma_long": 92.83,
+      "ma_short": 94.65,
+      "ma_long": 92.96,
       "high52": 99.48,
       "low52": 67.54,
-      "asOf": "2026-12-30T21:00:03+00:00",
+      "asOf": "2026-12-31T15:03:39+00:00",
       "name": "コカ・コーラ",
       "yuutaiWarning": false,
       "analysis": {
-        "score": 75,
+        "score": 71,
         "rating": "candidate",
         "reasons": [
           {
@@ -302,17 +302,17 @@
           },
           {
             "text": "75日線の傾き（20日で+1.5%）",
-            "pts": 7.7,
+            "pts": 7.4,
             "max": 15
           },
           {
-            "text": "52週高値の95%の位置",
-            "pts": 16.4,
+            "text": "52週高値の94%の位置",
+            "pts": 16.2,
             "max": 20
           },
           {
-            "text": "半年の値上がり率 +15.8%",
-            "pts": 10.5,
+            "text": "半年の値上がり率 +11.5%",
+            "pts": 7.7,
             "max": 20
           },
           {
@@ -332,11 +332,6 @@
             "keyword": "提携",
             "title": "コカ・コーラ、映画館大手リーガルと提携 ペプシコに新たな打撃 - Reuters",
             "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNY1k1QjktYldTQnZ3QVlLSEVwcHEtNlpiczlxU3luUnI2NlFYc3B3N3h0S28xSlJxM1Z1NXRwcndQOGJ4T21RVmNyV210U0NDVlFCYUNZS2RtZXdLVlhIb2hkSGh3UXZIX285RjltODJpTGp1RWVKeG1GWHdudVpGa2JhVGtQUVRpYmNUSS13Rnpadw?oc=5"
-          },
-          {
-            "keyword": "増配",
-            "title": "米コカ・コーラ株、最高値から6%下落 増配連続記録は64年に - BigGo ファイナンス",
-            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE95SU1FTnlOdDBYYWxLVDdwd1J2Z0hDNWFuMlJDUXhCU3liamhZcDY4dVhlYkJ3UE1xWHU3Y0RMNFV1Q05KN25jalI2Ry1xcWNPNm1QS1FocF9obVhoeFRtZER4T3AxN05RS3gtTDRKdTVCbzBa?oc=5"
           }
         ],
         "riskFlag": false
@@ -456,13 +451,7 @@
       "news": {
         "checked": true,
         "count": 8,
-        "warnings": [
-          {
-            "keyword": "事故",
-            "title": "残る多くの矛盾と謎　熊本地震でのイオンモール爆発事故　火元は自動販売機？中間整理公表も証言とガス600キロ漏れの“ずれ” - ｄメニューニュース",
-            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WNHFOUWZnd1RlMzI4NEdiWDhVVmhJU2RMdlZZekQtQ2pjanlJdmowVGRTNWdFalVOdVFPdnAzekxaQ3lqMDVlaV9HMEl1aVJ2QkpHN2poUFp3TUkzQ0ptZ2hYb3YxSExGcHRnRkVrRdIBdEFVX3lxTE8wQnViYXFWR2xEdzJFNkJ1TzlUX28xa1FrR29UX1ctdUhRVTdKaldERGh1bHREeG5Xd2R4Qk00OUdkX19uYjJaTW8ybGZydXljN3cxZkJQRmhHUldUbWpXeUtKWFJxWEhlYVdwVl82OTBoMHNf?oc=5"
-          }
-        ],
+        "warnings": [],
         "positives": [
           {
             "keyword": "提携",
@@ -470,7 +459,7 @@
             "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1sRU9SOUROUWVVVjZvS2xCU3NWOU1NQk8ydXpiWkR6b0ZPMHZ4ekJwTEpDXzcyUGtvLU1BWFhONEdfS19pYWhDMlFNRkhJUTBWWkZVVm1lRQ?oc=5"
           }
         ],
-        "riskFlag": true
+        "riskFlag": false
       }
     },
     "JP:9119": {
