@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-31T15:03:35.044150+00:00",
+  "updated": "2027-01-01T01:59:06.811149+00:00",
   "fx": {
-    "USDJPY": 162.748
+    "USDJPY": 162.75
   },
   "prices": {
     "JP:7203": {
@@ -158,6 +158,11 @@
         "warnings": [],
         "positives": [
           {
+            "keyword": "最高益",
+            "title": "三菱商事・中西社長がファンドと総合商社3つの違いを熱弁「単なる集合じゃない」、過去最高益1.2兆円へ飛躍する原動力の正体 - ダイヤモンド・オンライン",
+            "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE05V2xBdDNsYTRZMk43NTQtNTdia3Q3czNUamdtQi1FQVFMNHRwa3V1RVJhejN1MTEzV21ZTVlsZTdmVXNnY0VGaE1sbEg?oc=5"
+          },
+          {
             "keyword": "提携",
             "title": "東電の外部資本提携、伊藤忠や三菱商事などが参画に関心＝関係者 - Reuters",
             "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZGhFRFVnN2VHM3BTd3lYbV9ORWluV1NEMkpoNjllSnd6T2NvZUo1ckFWR2VJR0NoOGFYVWh1N0V6aWREUC1oeVYtNFJRb2ZyTl9Tc0tIeVZnYlRhLWt6WHFhUU83b2tLOGhCaTAzTTg1MlEyb0JZb3JPbjNlc0hFeVZZWkhhdw?oc=5"
@@ -172,19 +177,19 @@
       }
     },
     "US:AAPL": {
-      "price": 338.83,
-      "prevClose": 339.9800109863281,
-      "changePct": -0.34,
+      "price": 337.33,
+      "prevClose": 343.3999938964844,
+      "changePct": -1.77,
       "currency": "USD",
-      "ma_short": 343.59,
-      "ma_long": 342.92,
+      "ma_short": 344.2,
+      "ma_long": 342.82,
       "high52": 358.54,
       "low52": 246.63,
-      "asOf": "2026-12-31T15:03:41+00:00",
+      "asOf": "2026-12-31T21:00:01+00:00",
       "name": "Apple",
       "yuutaiWarning": false,
       "analysis": {
-        "score": 61,
+        "score": 64,
         "rating": "watch",
         "reasons": [
           {
@@ -193,18 +198,18 @@
             "max": 25
           },
           {
-            "text": "75日線の傾き（20日で+1.7%）",
-            "pts": 8.6,
+            "text": "75日線の傾き（20日で+1.9%）",
+            "pts": 9.4,
             "max": 15
           },
           {
-            "text": "52週高値の95%の位置",
-            "pts": 16.3,
+            "text": "52週高値の94%の位置",
+            "pts": 16.1,
             "max": 20
           },
           {
-            "text": "半年の値上がり率 +9.8%",
-            "pts": 6.5,
+            "text": "半年の値上がり率 +14.6%",
+            "pts": 9.7,
             "max": 20
           },
           {
@@ -226,39 +231,39 @@
       }
     },
     "US:MSFT": {
-      "price": 459.57,
-      "prevClose": 462.1700134277344,
-      "changePct": -0.56,
+      "price": 457.31,
+      "prevClose": 461.8399963378906,
+      "changePct": -0.98,
       "currency": "USD",
-      "ma_short": 458.79,
-      "ma_long": 499.3,
+      "ma_short": 460.26,
+      "ma_long": 499.8,
       "high52": 555.8,
       "low52": 352.83,
-      "asOf": "2026-12-31T15:03:44+00:00",
+      "asOf": "2026-12-31T21:00:01+00:00",
       "name": "Microsoft",
       "yuutaiWarning": false,
       "analysis": {
-        "score": 39,
+        "score": 35,
         "rating": "caution",
         "reasons": [
           {
-            "text": "株価と25日線・75日線の並び（株価>25日線、25日線<75日線）",
-            "pts": 5.0,
+            "text": "株価と25日線・75日線の並び（株価<25日線、25日線<75日線）",
+            "pts": 0.0,
             "max": 25
           },
           {
-            "text": "75日線の傾き（20日で-2.3%）",
+            "text": "75日線の傾き（20日で-2.2%）",
             "pts": 0.0,
             "max": 15
           },
           {
-            "text": "52週高値の83%の位置",
-            "pts": 8.5,
+            "text": "52週高値の82%の位置",
+            "pts": 8.2,
             "max": 20
           },
           {
-            "text": "半年の値上がり率 +17.7%",
-            "pts": 11.8,
+            "text": "半年の値上がり率 +19.0%",
+            "pts": 12.7,
             "max": 20
           },
           {
@@ -280,19 +285,19 @@
       }
     },
     "US:KO": {
-      "price": 93.815,
-      "prevClose": 94.11000061035156,
-      "changePct": -0.31,
+      "price": 93.24,
+      "prevClose": 94.69999694824219,
+      "changePct": -1.54,
       "currency": "USD",
-      "ma_short": 94.65,
-      "ma_long": 92.96,
+      "ma_short": 94.8,
+      "ma_long": 92.89,
       "high52": 99.48,
       "low52": 67.54,
-      "asOf": "2026-12-31T15:03:39+00:00",
+      "asOf": "2026-12-31T21:00:02+00:00",
       "name": "コカ・コーラ",
       "yuutaiWarning": false,
       "analysis": {
-        "score": 71,
+        "score": 73,
         "rating": "candidate",
         "reasons": [
           {
@@ -302,17 +307,17 @@
           },
           {
             "text": "75日線の傾き（20日で+1.5%）",
-            "pts": 7.4,
+            "pts": 7.6,
             "max": 15
           },
           {
             "text": "52週高値の94%の位置",
-            "pts": 16.2,
+            "pts": 15.8,
             "max": 20
           },
           {
-            "text": "半年の値上がり率 +11.5%",
-            "pts": 7.7,
+            "text": "半年の値上がり率 +14.7%",
+            "pts": 9.8,
             "max": 20
           },
           {
@@ -451,7 +456,18 @@
       "news": {
         "checked": true,
         "count": 8,
-        "warnings": [],
+        "warnings": [
+          {
+            "keyword": "事故",
+            "title": "残る多くの矛盾と謎 熊本地震でのイオンモール爆発事故 火元は自動販売機?中間整理公表も証言とガス600キロ漏れの“ずれ” - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBleG9EVUppRWR2LXM5cjVwbktnQURsdkNhckk2VURIaGJzS3lpMFVCUWR3NnM1Vlp5YXVFSEVyNXNGUHZ3MktkcksxdW1VNmdj?oc=5"
+          },
+          {
+            "keyword": "事故",
+            "title": "残る多くの矛盾と謎　熊本地震でのイオンモール爆発事故　火元は自動販売機？中間整理公表も証言とガス600キロ漏れの“ずれ” - ｄメニューニュース",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WNHFOUWZnd1RlMzI4NEdiWDhVVmhJU2RMdlZZekQtQ2pjanlJdmowVGRTNWdFalVOdVFPdnAzekxaQ3lqMDVlaV9HMEl1aVJ2QkpHN2poUFp3TUkzQ0ptZ2hYb3YxSExGcHRnRkVrRdIBdEFVX3lxTE8wQnViYXFWR2xEdzJFNkJ1TzlUX28xa1FrR29UX1ctdUhRVTdKaldERGh1bHREeG5Xd2R4Qk00OUdkX19uYjJaTW8ybGZydXljN3cxZkJQRmhHUldUbWpXeUtKWFJxWEhlYVdwVl82OTBoMHNf?oc=5"
+          }
+        ],
         "positives": [
           {
             "keyword": "提携",
@@ -459,7 +475,7 @@
             "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1sRU9SOUROUWVVVjZvS2xCU3NWOU1NQk8ydXpiWkR6b0ZPMHZ4ekJwTEpDXzcyUGtvLU1BWFhONEdfS19pYWhDMlFNRkhJUTBWWkZVVm1lRQ?oc=5"
           }
         ],
-        "riskFlag": false
+        "riskFlag": true
       }
     },
     "JP:9119": {
